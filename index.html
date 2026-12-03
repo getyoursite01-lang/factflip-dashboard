@@ -92,10 +92,11 @@ $('#loginBtn').onclick=async()=>{
 };
 $('#pw').addEventListener('keydown',e=>{if(e.key==='Enter')$('#loginBtn').click()});
 function badge(st){const m={ready:'Ждёт одобрения',approved:'Одобрено',published:'Опубликовано',skipped:'Пропущено'};return '<span class="badge b-'+st+'">'+(m[st]||st)+'</span>'}
+function qcBadge(v){if(!v.qc)return '';const q=v.qc;const ok=q.pass;const t=ok?('Проверка: OK · '+q.score+'/100'):('Проверка: есть замечания · '+q.score+'/100');const iss=(q.issues&&q.issues.length)?(' title="'+q.issues.join('; ').replace(/"/g,'')+'"'):'';return ' <span class="badge"'+iss+' style="background:'+(ok?'#14532d':'#7f1d1d')+';color:#fff">'+t+'</span>'}
 function vcard(v,actions){
   let h='<div class="card"><video controls preload="metadata" src="'+v.url+'"></video>';
   h+='<div class="vtitle">'+v.title+'</div>';
-  h+='<div class="meta">'+v.date+' · '+(v.duration?v.duration+' сек':'')+' · '+badge(v.status)+'</div>';
+  h+='<div class="meta">'+v.date+' · '+(v.duration?v.duration+' сек':'')+' · '+badge(v.status)+qcBadge(v)+'</div>';
   if(actions){h+='<div class="row"><button class="btn btn-ok" onclick="decide(\''+v.id+'\',\'approve\')">Одобрить и опубликовать</button><button class="btn btn-bad" onclick="decide(\''+v.id+'\',\'skip\')">Пропустить</button></div>'}
   if(v.youtube_url)h+='<div class="note">YouTube: <a href="'+v.youtube_url+'" target="_blank">'+v.youtube_url+'</a></div>';
   if(v.tiktok_url)h+='<div class="note">TikTok: <a href="'+v.tiktok_url+'" target="_blank">'+v.tiktok_url+'</a></div>';
