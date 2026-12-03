@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T03:37:29.621985+00:00",
+  "updated": "2026-12-03T11:56:35.661001+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -75,7 +75,9 @@
       "date": "2026-12-02",
       "duration": 38.5,
       "status": "ready",
-      "format": ""
+      "format": "",
+      "youtube_url": "",
+      "tiktok_url": ""
     },
     {
       "id": "2026-12-03-ai-inside-the-supreme-court-fight-5-shocking-moments",
@@ -83,9 +85,11 @@
       "channel": "ai_videos",
       "file": "videos/2026-12-03-ai-inside-the-supreme-court-fight-5-shocking-moments.mp4",
       "date": "2026-12-03",
-      "duration": 38.0,
+      "duration": null,
       "status": "ready",
-      "format": ""
+      "format": "",
+      "youtube_url": "",
+      "tiktok_url": ""
     },
     {
       "id": "2026-12-02-ai-moon-vanishes-tonight-5-shocking-consequences",
@@ -93,9 +97,11 @@
       "channel": "ai_videos",
       "file": "videos/2026-12-02-ai-moon-vanishes-tonight-5-shocking-consequences.mp4",
       "date": "2026-12-02",
-      "duration": 28.0,
+      "duration": null,
       "status": "ready",
-      "format": ""
+      "format": "",
+      "youtube_url": "",
+      "tiktok_url": ""
     },
     {
       "id": "2026-12-02-ai-7-insane-things-that-happen-when-gravity-vanishes-",
@@ -103,9 +109,11 @@
       "channel": "ai_videos",
       "file": "videos/2026-12-02-ai-7-insane-things-that-happen-when-gravity-vanishes-.mp4",
       "date": "2026-12-02",
-      "duration": 46.4,
+      "duration": null,
       "status": "ready",
-      "format": ""
+      "format": "",
+      "youtube_url": "",
+      "tiktok_url": ""
     },
     {
       "id": "2026-12-02-memes-27-seconds-that-ll-make-you-hate-group-chats-forev",
@@ -113,9 +121,11 @@
       "channel": "memes",
       "file": "videos/2026-12-02-memes-27-seconds-that-ll-make-you-hate-group-chats-forev.mp4",
       "date": "2026-12-02",
-      "duration": 8.0,
+      "duration": null,
       "status": "ready",
-      "format": ""
+      "format": "",
+      "youtube_url": "",
+      "tiktok_url": ""
     },
     {
       "id": "2026-12-02-memes-try-not-to-laugh-15-second-zoom-cat-attack",
@@ -123,9 +133,11 @@
       "channel": "memes",
       "file": "videos/2026-12-02-memes-try-not-to-laugh-15-second-zoom-cat-attack.mp4",
       "date": "2026-12-02",
-      "duration": 8.0,
+      "duration": null,
       "status": "ready",
-      "format": ""
+      "format": "",
+      "youtube_url": "",
+      "tiktok_url": ""
     },
     {
       "id": "2026-12-02-memes-10-minutes-of-ramen-disasters-you-ll-never-forget",
@@ -133,9 +145,11 @@
       "channel": "memes",
       "file": "videos/2026-12-02-memes-10-minutes-of-ramen-disasters-you-ll-never-forget.mp4",
       "date": "2026-12-02",
-      "duration": 8.0,
+      "duration": null,
       "status": "ready",
-      "format": ""
+      "format": "",
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
