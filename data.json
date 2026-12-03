@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T22:01:29.886888+00:00",
+  "updated": "2026-12-03T22:08:01.286052+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -219,6 +219,24 @@
         "score": 100,
         "issues": [],
         "duration": 45.7
+      },
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-03-ai-7-shocking-changes-if-the-ocean-disappeared-for-24",
+      "title": "7 Shocking Changes If the Ocean Disappeared for 24 Hours",
+      "channel": "ai_videos",
+      "file": "videos/2026-12-03-ai-7-shocking-changes-if-the-ocean-disappeared-for-24.mp4",
+      "date": "2026-12-03",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "duration": 34.0
       },
       "youtube_url": "",
       "tiktok_url": ""
