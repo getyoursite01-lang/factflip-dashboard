@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:48:14.796799+00:00",
+  "updated": "2026-12-03T23:54:44.001990+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -110,7 +110,7 @@
       "file": "videos/2026-12-02-ai-moon-vanishes-tonight-5-shocking-consequences.mp4",
       "date": "2026-12-02",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -118,8 +118,8 @@
         "issues": [],
         "duration": 28.0
       },
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/qJOCuvCpCvE",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7715229895357467917"
     },
     {
       "id": "2026-12-02-ai-7-insane-things-that-happen-when-gravity-vanishes-",
