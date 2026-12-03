@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T11:56:35.661001+00:00",
+  "updated": "2026-12-03T12:09:37.817472+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -74,7 +74,7 @@
       "file": "videos/2026-12-02-ai-earth-stops-spinning-5-seconds.mp4",
       "date": "2026-12-02",
       "duration": 38.5,
-      "status": "ready",
+      "status": "approved",
       "format": "",
       "youtube_url": "",
       "tiktok_url": ""
