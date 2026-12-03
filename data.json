@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:29:42.151095+00:00",
+  "updated": "2026-12-03T12:31:37.098563+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -76,6 +76,12 @@
       "duration": 38.5,
       "status": "published",
       "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "duration": 38.5
+      },
       "youtube_url": "https://youtube.com/shorts/GyRiJBZ3EVE",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7715049581389581581"
     },
@@ -88,6 +94,12 @@
       "duration": null,
       "status": "ready",
       "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "duration": 38.0
+      },
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -100,6 +112,12 @@
       "duration": null,
       "status": "ready",
       "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "duration": 28.0
+      },
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -112,6 +130,12 @@
       "duration": null,
       "status": "ready",
       "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "duration": 46.4
+      },
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -124,6 +148,16 @@
       "duration": null,
       "status": "ready",
       "format": "",
+      "qc": {
+        "pass": false,
+        "score": 25,
+        "issues": [
+          "no audio stream",
+          "too short: 8s",
+          "audio level unknown"
+        ],
+        "duration": 8.0
+      },
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -136,6 +170,16 @@
       "duration": null,
       "status": "ready",
       "format": "",
+      "qc": {
+        "pass": false,
+        "score": 25,
+        "issues": [
+          "no audio stream",
+          "too short: 8s",
+          "audio level unknown"
+        ],
+        "duration": 8.0
+      },
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -148,6 +192,16 @@
       "duration": null,
       "status": "ready",
       "format": "",
+      "qc": {
+        "pass": false,
+        "score": 25,
+        "issues": [
+          "no audio stream",
+          "too short: 8s",
+          "audio level unknown"
+        ],
+        "duration": 8.0
+      },
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -160,6 +214,12 @@
       "duration": 45.7,
       "status": "ready",
       "format": "movie recap (dramatic story narration over cinematic clips)",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "duration": 45.7
+      },
       "youtube_url": "",
       "tiktok_url": ""
     }
