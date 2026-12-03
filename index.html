@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FactFlip — панель команды</title>
+<style>
+:root{--bg:#0b0e14;--card:#151a24;--line:#232b3a;--txt:#eef2f8;--mut:#93a1b8;--acc:#ffd60a;--ok:#2ecc71;--bad:#ff5c5c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{padding:20px 16px 8px;display:flex;align-items:center;gap:12px;max-width:980px;margin:0 auto}
+header img{width:44px;height:44px;border-radius:50%}
+h1{font-size:22px;margin:0}h2{font-size:17px;margin:26px 0 10px}
+main{max-width:980px;margin:0 auto;padding:0 16px 40px}
+.sub{color:var(--mut);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+video{width:100%;border-radius:10px;background:#000;aspect-ratio:9/16;object-fit:cover}
+.vtitle{font-weight:600;margin:10px 0 4px;font-size:15px}
+.meta{color:var(--mut);font-size:12px;margin-bottom:10px}
+.btn{border:0;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600;cursor:pointer}
+.btn-ok{background:var(--ok);color:#06280f}.btn-bad{background:#2a3242;color:var(--txt)}
+.btn-acc{background:var(--acc);color:#111}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.badge{display:inline-block;padding:2px 8px;border-radius:20px;font-size:11px;font-weight:700}
+.b-ready{background:#3a3410;color:var(--acc)}.b-approved{background:#0f3a22;color:var(--ok)}.b-published{background:#12314d;color:#6fc3ff}.b-skipped{background:#3a2020;color:var(--bad)}
+a{color:#6fc3ff;text-decoration:none}
+ul{margin:6px 0;padding-left:18px}li{margin:4px 0;font-size:14px}
+#login{max-width:360px;margin:12vh auto;padding:24px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:center}
+#login input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0e1219;color:var(--txt);font-size:16px;margin:12px 0}
+.err{color:var(--bad);font-size:13px;min-height:16px}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.kv:last-child{border-bottom:0}.kv b{font-weight:600}
+.hidden{display:none}
+.note{color:var(--mut);font-size:13px;margin-top:8px}
+</style>
+</head>
+<body>
+<div id="login" class="hidden">
+  <h1>FactFlip</h1>
+  <div class="sub">Панель команды. Введи пароль.</div>
+  <input id="pw" type="password" placeholder="Пароль" autocomplete="current-password">
+  <button class="btn btn-acc" id="loginBtn" style="width:100%">Войти</button>
+  <div class="err" id="loginErr"></div>
+</div>
+
+<div id="app" class="hidden">
+<header>
+  <img src="https://raw.githubusercontent.com/getyoursite01-lang/factflip-dashboard/main/logo.png" alt="" onerror="this.style.display='none'">
+  <div>
+    <h1>FactFlip — панель команды</h1>
+    <div class="sub" id="updated"></div>
+  </div>
+</header>
+<main>
+  <h2>Видео на одобрение</h2>
+  <div id="queue"></div>
+
+  <h2>Управление</h2>
+  <div class="card">
+    <div class="row">
+      <button class="btn btn-acc" id="reqVideo">Сделать новое видео сейчас</button>
+    </div>
+    <div class="note" id="reqNote"></div>
+  </div>
+
+  <h2>Опубликовано</h2>
+  <div id="published"></div>
+
+  <h2>Команда и расписание</h2>
+  <div class="card" id="system"></div>
+
+  <h2>Чему команда научилась</h2>
+  <div class="card" id="learnings"></div>
+
+  <h2>Каналы</h2>
+  <div class="card" id="channels"></div>
+
+  <h2>Мемы (на паузе)</h2>
+  <div id="memes"></div>
+</main>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+let DATA=null;
+async function api(path,opts){const r=await fetch(path,opts);if(r.status===401){showLogin();throw new Error('auth')}return r.json()}
+function showLogin(){$('#login').classList.remove('hidden');$('#app').classList.add('hidden')}
+function showApp(){$('#login').classList.add('hidden');$('#app').classList.remove('hidden')}
+$('#loginBtn').onclick=async()=>{
+  const r=await fetch('/api/login',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({password:$('#pw').value})});
+  if(r.ok){load()}else{$('#loginErr').textContent='Неверный пароль'}
+};
+$('#pw').addEventListener('keydown',e=>{if(e.key==='Enter')$('#loginBtn').click()});
+function badge(st){const m={ready:'Ждёт одобрения',approved:'Одобрено',published:'Опубликовано',skipped:'Пропущено'};return '<span class="badge b-'+st+'">'+(m[st]||st)+'</span>'}
+function vcard(v,actions){
+  let h='<div class="card"><video controls preload="metadata" src="'+v.url+'"></video>';
+  h+='<div class="vtitle">'+v.title+'</div>';
+  h+='<div class="meta">'+v.date+' · '+(v.duration?v.duration+' сек':'')+' · '+badge(v.status)+'</div>';
+  if(actions){h+='<div class="row"><button class="btn btn-ok" onclick="decide(\''+v.id+'\',\'approve\')">Одобрить и опубликовать</button><button class="btn btn-bad" onclick="decide(\''+v.id+'\',\'skip\')">Пропустить</button></div>'}
+  if(v.youtube_url)h+='<div class="note">YouTube: <a href="'+v.youtube_url+'" target="_blank">'+v.youtube_url+'</a></div>';
+  if(v.tiktok_url)h+='<div class="note">TikTok: <a href="'+v.tiktok_url+'" target="_blank">'+v.tiktok_url+'</a></div>';
+  return h+'</div>';
+}
+async function decide(id,action){
+  const r=await fetch('/api/decide',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id,action})});
+  const j=await r.json().catch(()=>({}));
+  if(r.ok){load()}else{alert(j.error||'Не получилось. Попробуй ещё раз.')}
+}
+$('#reqVideo').onclick=async()=>{
+  const r=await fetch('/api/decide',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({action:'request_video'})});
+  $('#reqNote').textContent=r.ok?'Запрос отправлен. Команда сделает видео при ближайшем запуске.':'Не получилось отправить запрос.';
+};
+async function load(){
+  try{DATA=await api('/api/data')}catch(e){return}
+  showApp();
+  $('#updated').textContent='Обновлено: '+new Date(DATA.updated).toLocaleString('ru-RU');
+  const q=DATA.videos.filter(v=>v.channel==='ai_videos'&&v.status==='ready');
+  const appr=DATA.videos.filter(v=>v.channel==='ai_videos'&&v.status==='approved');
+  $('#queue').innerHTML=(q.length||appr.length)?'<div class="grid">'+appr.map(v=>vcard(v,false)).join('')+q.map(v=>vcard(v,true)).join('')+'</div>':'<div class="card">Новых видео пока нет. Команда сделает следующее по расписанию.</div>';
+  const pub=DATA.videos.filter(v=>v.status==='published');
+  $('#published').innerHTML=pub.length?'<div class="grid">'+pub.map(v=>vcard(v,false)).join('')+'</div>':'<div class="card">Пока ничего не опубликовано.</div>';
+  const s=DATA.system;
+  $('#system').innerHTML='<div class="kv"><span>Движок</span><b>'+s.engine+'</b></div>'+s.schedule.map(x=>'<div class="kv"><span>'+x.name+'</span><b>'+x.when+'</b></div>').join('')+'<div class="kv"><span>Режим</span><b>'+s.approval_mode+'</b></div>';
+  $('#learnings').innerHTML='<div class="sub">Обновлено: '+DATA.learnings.updated+'</div><ul>'+DATA.learnings.patterns.map(p=>'<li>'+p+'</li>').join('')+'</ul>';
+  const c=DATA.channels.ai_videos;
+  $('#channels').innerHTML='<div class="kv"><span>YouTube</span><b><a href="'+c.youtube.url+'" target="_blank">'+c.youtube.handle+'</a></b></div><div class="kv"><span>TikTok</span><b><a href="'+c.tiktok.url+'" target="_blank">@'+c.tiktok.username+'</a></b></div>';
+  const memes=DATA.videos.filter(v=>v.channel==='memes');
+  $('#memes').innerHTML=memes.length?'<div class="grid">'+memes.map(v=>vcard(v,false)).join('')+'</div>':'<div class="card">Нет видео.</div>';
+}
+load();
+</script>
+</body>
+</html>

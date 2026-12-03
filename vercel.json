@@ -1,0 +1,1 @@
+{"functions":{"api/data.js":{"maxDuration":30},"api/decide.js":{"maxDuration":30},"api/login.js":{"maxDuration":15}}}

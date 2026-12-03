@@ -1,0 +1,159 @@
+{
+  "updated": "2026-12-03T03:37:29.621985+00:00",
+  "channels": {
+    "ai_videos": {
+      "accounts": {
+        "tiktok": null,
+        "youtube": null
+      },
+      "cadence": "1 video/day",
+      "format": "AI videos 30-60 seconds: what-if scenarios, surprising facts, mini-stories. English voiceover, burned-in captions, 6-10 AI scenes with a cut every 3-5 seconds, varied shot types, alternating zoom in/out, big hook text on screen for the first 2.6 seconds.",
+      "name": "FactFlip",
+      "platforms": [
+        "youtube_shorts",
+        "tiktok"
+      ],
+      "handle": "@FactFlip",
+      "handle_fallback": "@FactFlipDaily",
+      "description": "Facts that flip your brain. What-if scenarios, impossible stories and science twists in under a minute. New video every day.",
+      "youtube": {
+        "handle": "@FactFlip-f3f",
+        "url": "https://www.youtube.com/@FactFlip-f3f",
+        "channel_id": "UChKVAEHKhPfdehaYvkQ22LQ",
+        "connected": true,
+        "banner_v2": true
+      },
+      "tiktok": {
+        "username": "dadgolubev",
+        "display_name": "FactFlip",
+        "url": "https://www.tiktok.com/@dadgolubev",
+        "sign_in": "Google (golubevdad@gmail.com), no TikTok password",
+        "bio": "Facts that flip your brain. New video daily.",
+        "connected": true
+      }
+    },
+    "memes": {
+      "accounts": {
+        "tiktok": null,
+        "youtube": null
+      },
+      "cadence": "3 videos/day",
+      "format": "Original memes in trending formats: AI-generated image or short clip, bold top/bottom captions, 7-15 seconds, loopable. Never repost someone else's meme unchanged.",
+      "name": "TBD by Dan",
+      "platforms": [
+        "youtube_shorts",
+        "tiktok"
+      ],
+      "status": "parked",
+      "parked_note": "Dan parked memes 2026-12-02: system memes not good enough. Do not produce memes until Dan reopens."
+    }
+  },
+  "system": {
+    "engine": "Groq (openai/gpt-oss-120b) + Piper voice + stock photos/video",
+    "schedule": [
+      {
+        "name": "Новое AI-видео",
+        "when": "Каждый день ~17:01 (New York)"
+      },
+      {
+        "name": "Изучение вирусных видео",
+        "when": "Понедельник ~12:09"
+      },
+      {
+        "name": "Мемы",
+        "when": "На паузе (ты остановил 2 декабря)"
+      }
+    ],
+    "approval_mode": "Ты одобряешь каждое видео перед публикацией"
+  },
+  "videos": [
+    {
+      "id": "2026-12-02-ai-earth-stops-spinning-5-seconds",
+      "title": "What If Earth Stopped Spinning for 5 Seconds?",
+      "channel": "ai_videos",
+      "file": "videos/2026-12-02-ai-earth-stops-spinning-5-seconds.mp4",
+      "date": "2026-12-02",
+      "duration": 38.5,
+      "status": "ready",
+      "format": ""
+    },
+    {
+      "id": "2026-12-03-ai-inside-the-supreme-court-fight-5-shocking-moments",
+      "title": "Inside the Supreme Court Fight: 5 Shocking Moments",
+      "channel": "ai_videos",
+      "file": "videos/2026-12-03-ai-inside-the-supreme-court-fight-5-shocking-moments.mp4",
+      "date": "2026-12-03",
+      "duration": 38.0,
+      "status": "ready",
+      "format": ""
+    },
+    {
+      "id": "2026-12-02-ai-moon-vanishes-tonight-5-shocking-consequences",
+      "title": "Moon Vanishes Tonight: 5 Shocking Consequences",
+      "channel": "ai_videos",
+      "file": "videos/2026-12-02-ai-moon-vanishes-tonight-5-shocking-consequences.mp4",
+      "date": "2026-12-02",
+      "duration": 28.0,
+      "status": "ready",
+      "format": ""
+    },
+    {
+      "id": "2026-12-02-ai-7-insane-things-that-happen-when-gravity-vanishes-",
+      "title": "7 Insane Things That Happen When Gravity Vanishes for Ten Seconds",
+      "channel": "ai_videos",
+      "file": "videos/2026-12-02-ai-7-insane-things-that-happen-when-gravity-vanishes-.mp4",
+      "date": "2026-12-02",
+      "duration": 46.4,
+      "status": "ready",
+      "format": ""
+    },
+    {
+      "id": "2026-12-02-memes-27-seconds-that-ll-make-you-hate-group-chats-forev",
+      "title": "27 Seconds That’ll Make You Hate Group Chats Forever 😱📱",
+      "channel": "memes",
+      "file": "videos/2026-12-02-memes-27-seconds-that-ll-make-you-hate-group-chats-forev.mp4",
+      "date": "2026-12-02",
+      "duration": 8.0,
+      "status": "ready",
+      "format": ""
+    },
+    {
+      "id": "2026-12-02-memes-try-not-to-laugh-15-second-zoom-cat-attack",
+      "title": "TRY NOT TO LAUGH: 15‑Second Zoom Cat Attack 🤣💻",
+      "channel": "memes",
+      "file": "videos/2026-12-02-memes-try-not-to-laugh-15-second-zoom-cat-attack.mp4",
+      "date": "2026-12-02",
+      "duration": 8.0,
+      "status": "ready",
+      "format": ""
+    },
+    {
+      "id": "2026-12-02-memes-10-minutes-of-ramen-disasters-you-ll-never-forget",
+      "title": "10 Minutes of Ramen Disasters You’ll Never Forget 🍜🔥",
+      "channel": "memes",
+      "file": "videos/2026-12-02-memes-10-minutes-of-ramen-disasters-you-ll-never-forget.mp4",
+      "date": "2026-12-02",
+      "duration": 8.0,
+      "status": "ready",
+      "format": ""
+    }
+  ],
+  "learnings": {
+    "updated": "2026-12-02",
+    "patterns": [
+      "Start with a bold number and a curiosity hook (e.g., \"27 Facts That Will Make You Question Your Existence\") to promise a specific, intriguing list.",
+      "Use a \"TRY NOT TO LAUGH\" challenge format combined with emojis to signal a high-energy, fast-paced compilation.",
+      "Frame the video as a POV or role‑play scenario (e.g., \"[HOI4] POV: YOU'RE GERMANY\") to immerse viewers in a specific perspective.",
+      "Include a time‑based promise like \"10 Minutes of Random Memes\" or \"1 hour of memes\" to set clear expectations for length and content density.",
+      "Add a shock or risk element such as \"you laugh you restart\" or \"you'll die laughing\" to increase stakes and encourage re‑watching.",
+      "Target niche communities with specific keywords (e.g., \"School Memes Only Students Understand\") to capture highly engaged audiences.",
+      "Pair a high‑impact adjective with a subject (e.g., \"UNREAL Facts\", \"ACTUALLY Unbelievable Space Facts\") to amplify curiosity.",
+      "Incorporate trending meme phrases or templates (e.g., \"What? Meme\", \"Zias Laughing Meme Template\") to tap into current viral trends.",
+      "Use a countdown or list structure (e.g., \"15 Psychological Facts\", \"40 UNREAL Facts\") to provide a clear, digestible format.",
+      "Add emojis and punctuation to make the title stand out in feeds, signaling humor or excitement.",
+      "Promise a unique twist on a common format, such as testing clickbait or double‑checking facts, to differentiate from standard compilations.",
+      "Ensure the opening 3 seconds deliver a rapid montage of the most shocking or funny clips to hook viewers faster than existing videos."
+    ]
+  },
+  "memes_parked": true
+}
