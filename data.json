@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:09:37.817472+00:00",
+  "updated": "2026-12-03T12:13:48.284931+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -74,10 +74,10 @@
       "file": "videos/2026-12-02-ai-earth-stops-spinning-5-seconds.mp4",
       "date": "2026-12-02",
       "duration": 38.5,
-      "status": "approved",
+      "status": "published",
       "format": "",
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/GyRiJBZ3EVE",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7715049581389581581"
     },
     {
       "id": "2026-12-03-ai-inside-the-supreme-court-fight-5-shocking-moments",
