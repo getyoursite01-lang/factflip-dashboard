@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T12:13:48.284931+00:00",
+  "updated": "2026-12-03T12:29:42.151095+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -148,6 +148,18 @@
       "duration": null,
       "status": "ready",
       "format": "",
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-03-ai-three-impossible-creatures-that-defy-nature",
+      "title": "Three Impossible Creatures That Defy Nature",
+      "channel": "ai_videos",
+      "file": "videos/2026-12-03-ai-three-impossible-creatures-that-defy-nature.mp4",
+      "date": "2026-12-03",
+      "duration": 45.7,
+      "status": "ready",
+      "format": "movie recap (dramatic story narration over cinematic clips)",
       "youtube_url": "",
       "tiktok_url": ""
     }
