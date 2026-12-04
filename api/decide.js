@@ -42,6 +42,11 @@ module.exports = async (req, res) => {
       sha: sha || undefined
     })
   });
-  if (!put.ok) return res.status(502).json({ error: 'GitHub не принял запись (' + put.status + ')' });
+  if (!put.ok) {
+    const hint = put.status === 404
+      ? 'GitHub не видит репозиторий панели: у ключа панели нет доступа к нему. Скажи Muse починить доступ ключа.'
+      : 'GitHub не принял запись (' + put.status + ')';
+    return res.status(502).json({ error: hint });
+  }
   return res.status(200).json({ ok: true });
 };
