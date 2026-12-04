@@ -24,9 +24,10 @@ module.exports = async (req, res) => {
     try { doc = JSON.parse(Buffer.from(j.content, 'base64').toString('utf8')); } catch (e) {}
   }
   const now = new Date().toISOString();
-  if (body.action === 'request_video') {
-    doc.requests = doc.requests || [];
-    doc.requests.push({ type: 'new_video', at: now });
+  if (body.action === 'request_video' || body.action === 'request_movie') {
+    doc.requests = Array.isArray(doc.requests) ? doc.requests : [];
+    const isMovie = body.action === 'request_movie';
+    doc.requests.push({ type: isMovie ? 'new_movie' : 'new_video', channel: isMovie ? 'movie' : 'ai_videos', at: now });
   } else if (body.id && (body.action === 'approve' || body.action === 'skip')) {
     doc.decisions = doc.decisions || {};
     doc.decisions[body.id] = { action: body.action, at: now };
