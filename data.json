@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T12:47:10.122764+00:00",
+  "updated": "2026-12-04T16:40:52.766151+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -635,7 +635,7 @@
       "film": "",
       "style": "",
       "age_risk": false,
-      "tiktok_under_review": true,
+      "tiktok_under_review": false,
       "youtube_age_restricted": false,
       "youtube_claimed_content": true,
       "age_appeal_granted": true,
