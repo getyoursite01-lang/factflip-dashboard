@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T02:42:09.670394+00:00",
+  "updated": "2026-12-04T03:07:11.499247+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -78,11 +78,11 @@
       "tiktok": {
         "username": "scenflip",
         "url": "https://www.tiktok.com/@scenflip",
-        "display_name": "SceneFlip",
+        "display_name": "ScenFlip",
         "sign_in": "Google (golubevdot@gmail.com), no TikTok password",
         "bio": "Movie moments that flip the story. New video daily.",
         "connected": true,
-        "note": "username @scenflip is misspelled (parents created it); profile setup task is trying to change it to a correct sceneflip variant - update this record when it reports"
+        "note": "Profile set up 2026-12-03: bio exact, SceneFlip logo photo applied. Username @scenflip misspelled; TikTok blocked username changes for the new account (tried sceneflip, sceneflip.s, sceneflipdaily - all rejected; retry scheduled 2027-01-02). Display name locked until 2026-12-10 (7-day nickname rule; fix scheduled)."
       }
     }
   },
@@ -286,7 +286,7 @@
       "file": "videos/2026-12-03-movie-legend-scene.mp4",
       "date": "2026-12-03",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -294,8 +294,8 @@
         "issues": [],
         "duration": 48.0
       },
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/-B-CAGa6f3E",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7715279298772471053"
     },
     {
       "id": "2026-12-03-movie-interstellar-scene",
@@ -304,7 +304,7 @@
       "file": "videos/2026-12-03-movie-interstellar-scene.mp4",
       "date": "2026-12-03",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -312,8 +312,8 @@
         "issues": [],
         "duration": 48.0
       },
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/iJ7mUZpb7lQ",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7715279599650852109"
     }
   ],
   "learnings": {
