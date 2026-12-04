@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:08:35.098655+00:00",
+  "updated": "2026-12-04T03:18:11.130821+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -87,14 +87,18 @@
     }
   },
   "system": {
-    "engine": "Groq (openai/gpt-oss-120b) + Piper voice + stock photos/video",
+    "engine": "Groq (openai/gpt-oss-120b) + Kokoro voice + real video clips",
     "schedule": [
       {
-        "name": "Новое AI-видео",
+        "name": "FactFlip: новое видео и публикация",
         "when": "Каждый день ~17:01 (New York)"
       },
       {
-        "name": "Изучение вирусных видео",
+        "name": "SceneFlip: новая сцена и публикация",
+        "when": "Каждый день ~18:27 (New York)"
+      },
+      {
+        "name": "Изучение вирусных видео и своих результатов",
         "when": "Понедельник ~12:09"
       },
       {
@@ -120,6 +124,9 @@
         "issues": [],
         "duration": 38.5
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "https://youtube.com/shorts/GyRiJBZ3EVE",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7715049581389581581"
     },
@@ -138,6 +145,9 @@
         "issues": [],
         "duration": 38.0
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -156,6 +166,9 @@
         "issues": [],
         "duration": 28.0
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "https://youtube.com/shorts/qJOCuvCpCvE",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7715229895357467917"
     },
@@ -174,6 +187,9 @@
         "issues": [],
         "duration": 46.4
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -196,6 +212,9 @@
         ],
         "duration": 8.0
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -218,6 +237,9 @@
         ],
         "duration": 8.0
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -240,6 +262,9 @@
         ],
         "duration": 8.0
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -258,6 +283,9 @@
         "issues": [],
         "duration": 45.7
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -276,6 +304,9 @@
         "issues": [],
         "duration": 34.0
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "",
       "tiktok_url": ""
     },
@@ -294,6 +325,9 @@
         "issues": [],
         "duration": 48.0
       },
+      "film": "",
+      "style": "",
+      "age_risk": false,
       "youtube_url": "https://youtube.com/shorts/-B-CAGa6f3E",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7715279298772471053"
     },
@@ -312,6 +346,9 @@
         "issues": [],
         "duration": 48.0
       },
+      "film": "Interstellar",
+      "style": "tense_dialogue",
+      "age_risk": false,
       "youtube_url": "https://youtube.com/shorts/iJ7mUZpb7lQ",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7715279599650852109"
     }
