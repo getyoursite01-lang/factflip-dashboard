@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:55:02.709449+00:00",
+  "updated": "2026-12-04T01:22:20.933482+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -46,6 +46,16 @@
       ],
       "status": "parked",
       "parked_note": "Dan parked memes 2026-12-02: system memes not good enough. Do not produce memes until Dan reopens."
+    },
+    "movie": {
+      "name": "SceneFlip",
+      "status": "building",
+      "connected": false,
+      "formats": [
+        "real movie scene (original English audio, word-by-word captions synced to speech, film title bar)"
+      ],
+      "videos_per_day": 1,
+      "note": "Second channel decided 2026-12-03. Accounts to be created by parents (new Google + TikTok). Dan verdict 2026-12-03 evening: Legend (2015) scene video liked, Metropolis classic video rejected and deleted. SceneFlip now produces ONLY real scenes in the Legend style."
     }
   },
   "system": {
@@ -240,23 +250,39 @@
       },
       "youtube_url": "",
       "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-03-movie-legend-scene",
+      "title": "Unseen Danger Lurks in Legend (2015) – Shocking Moment!",
+      "channel": "movie",
+      "file": "videos/2026-12-03-movie-legend-scene.mp4",
+      "date": "2026-12-03",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "duration": 48.0
+      },
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "patterns": [
-      "Start with a bold number and a curiosity hook (e.g., \"27 Facts That Will Make You Question Your Existence\") to promise a specific, intriguing list.",
-      "Use a \"TRY NOT TO LAUGH\" challenge format combined with emojis to signal a high-energy, fast-paced compilation.",
-      "Frame the video as a POV or role‑play scenario (e.g., \"[HOI4] POV: YOU'RE GERMANY\") to immerse viewers in a specific perspective.",
-      "Include a time‑based promise like \"10 Minutes of Random Memes\" or \"1 hour of memes\" to set clear expectations for length and content density.",
-      "Add a shock or risk element such as \"you laugh you restart\" or \"you'll die laughing\" to increase stakes and encourage re‑watching.",
-      "Target niche communities with specific keywords (e.g., \"School Memes Only Students Understand\") to capture highly engaged audiences.",
-      "Pair a high‑impact adjective with a subject (e.g., \"UNREAL Facts\", \"ACTUALLY Unbelievable Space Facts\") to amplify curiosity.",
-      "Incorporate trending meme phrases or templates (e.g., \"What? Meme\", \"Zias Laughing Meme Template\") to tap into current viral trends.",
-      "Use a countdown or list structure (e.g., \"15 Psychological Facts\", \"40 UNREAL Facts\") to provide a clear, digestible format.",
-      "Add emojis and punctuation to make the title stand out in feeds, signaling humor or excitement.",
-      "Promise a unique twist on a common format, such as testing clickbait or double‑checking facts, to differentiate from standard compilations.",
-      "Ensure the opening 3 seconds deliver a rapid montage of the most shocking or funny clips to hook viewers faster than existing videos."
+      "Start with a bold, quantified claim and a curiosity gap (e.g., \"5 Facts About Sharks That Will Make Your JAWS Drop\").",
+      "Use a countdown/list format with a specific number (7, 10, 27, 40, 50) to promise multiple bite‑size facts or scenes.",
+      "Include a high‑stakes verb (SMASH, DESTROYS, ATTACK, AMBUSH) to convey action and urgency.",
+      "Pair a popular franchise or recognizable title with a specific scene description (\"Avengers - I'm Always Angry - Hulk SMASH Scene\").",
+      "Frame the title as a “what‑if” or hypothetical scenario that flips reality (\"What If Earth Stopped Spinning for 5 Seconds?\").",
+      "Add a time‑sensitive or limited‑duration hook (\"5 Seconds\", \"2025\", \"2020\") to suggest fresh or exclusive content.",
+      "Use brackets or emojis to highlight format cues (\"[4K]\", \"| Captions\", \"🔥\").",
+      "Combine a relatable human reaction phrase with a movie quote or line (\"I'm gonna walk on out of here and there ain't a thing you can do about it\").",
+      "Leverage cross‑cultural or language tags to broaden reach (e.g., Hindi titles, Unicode characters).",
+      "Place a “facts” or “story” promise after the main hook to signal educational value (\"27 Facts That Will Make You Question Your Existence\")."
     ]
   },
   "memes_parked": true
