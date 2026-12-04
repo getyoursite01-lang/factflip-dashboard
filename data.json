@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:06:48.314403+00:00",
+  "updated": "2026-12-04T22:15:34.904999+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -698,6 +698,60 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/iJ7mUZpb7lQ",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7715279599650852109"
+    },
+    {
+      "id": "2026-12-04-ai-5-minutes-inside-a-black-hole-the-impossible-escap",
+      "title": "5 Minutes Inside a Black Hole – The Impossible Escape",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-04-ai-5-minutes-inside-a-black-hole-the-impossible-escap.mp4",
+      "date": "2026-12-04",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "video bitrate low: 1431 kbps"
+        ],
+        "hard_fails": [],
+        "duration": 54.2,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1432,
+          "duration": 54.2,
+          "audio_mean_db": -21.2,
+          "silences": [],
+          "frames": {
+            "frames": 54,
+            "blank_frames": 0,
+            "frozen_ratio": 0.019,
+            "motion_mean": 25.541,
+            "caption_band_activity": 35.103,
+            "sharpness_median": 1112.8,
+            "sharpness_hi_median": 376.4,
+            "sharpness_min": 382.0,
+            "hook_edge_touch": 840,
+            "phash": "006018780ffebe38"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "006018780ffebe38",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
