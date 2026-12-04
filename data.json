@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:35:06.157088+00:00",
+  "updated": "2026-12-04T02:42:09.670394+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -30,7 +30,9 @@
         "sign_in": "Google (golubevdad@gmail.com), no TikTok password",
         "bio": "Facts that flip your brain. New video daily.",
         "connected": true
-      }
+      },
+      "browser_profile": "p3b3e7d60431b",
+      "browser_profile_label": "FactFlip"
     },
     "memes": {
       "accounts": {
@@ -49,17 +51,38 @@
     },
     "movie": {
       "name": "SceneFlip",
-      "status": "building",
-      "connected": false,
+      "status": "live",
+      "connected": true,
       "formats": [
         "real movie scene (original English audio, word-by-word captions synced to speech, film title bar)"
       ],
       "videos_per_day": 1,
-      "note": "Second channel decided 2026-12-03. Accounts to be created by parents (new Google + TikTok). Dan verdict 2026-12-03 evening: Legend (2015) scene video liked, Metropolis classic video rejected and deleted. SceneFlip produces ONLY real scenes in the Legend style. Dan then asked for full autonomy: the system itself chooses films and styles and posts itself, without asking him.",
+      "note": "SceneFlip live since 2026-12-03 evening: YouTube @SceneFlip.s (golubevdot@gmail.com) branded and verified; TikTok on the same Google. Fully autonomous: program chooses films/styles, QC-checks, publish-plan decides per platform (youtube/tiktok separately, duplicate guards on both), scheduled runs upload cleared videos in the channel's own browser profile.",
       "autonomy": {
         "film_choice": "program chooses itself: films discovered from viral scene content + built-in list, ranked by viral heat, no repeats, automatic fallback to the next film when a download fails",
         "style_choice": "program classifies each scene from its real dialogue (action clash / tense dialogue / emotional hit / power move / twist reveal) and picks hook, title angle, caption chunking and accent colour itself",
         "posting": "full auto: publish-plan clears QC-passed videos and the scheduled run uploads them itself; starts as soon as the SceneFlip accounts are connected"
+      },
+      "youtube": {
+        "handle": "@SceneFlip.s",
+        "url": "https://www.youtube.com/@SceneFlip.s",
+        "channel_id": "UCkAYe7DgUC-nncDq1P_syxA",
+        "google_account": "golubevdot@gmail.com",
+        "connected": true,
+        "branding": "profile picture + banner + description published 2026-12-03, verified on public channel page"
+      },
+      "youtube_url": "https://www.youtube.com/@SceneFlip.s",
+      "youtube_handle": "@SceneFlip.s",
+      "browser_profile": "p4efb6ea48ee5",
+      "browser_profile_label": "SceneFlip",
+      "tiktok": {
+        "username": "scenflip",
+        "url": "https://www.tiktok.com/@scenflip",
+        "display_name": "SceneFlip",
+        "sign_in": "Google (golubevdot@gmail.com), no TikTok password",
+        "bio": "Movie moments that flip the story. New video daily.",
+        "connected": true,
+        "note": "username @scenflip is misspelled (parents created it); profile setup task is trying to change it to a correct sceneflip variant - update this record when it reports"
       }
     }
   },
