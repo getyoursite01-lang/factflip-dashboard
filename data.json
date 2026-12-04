@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:22:20.933482+00:00",
+  "updated": "2026-12-04T01:34:39.161925+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -55,7 +55,12 @@
         "real movie scene (original English audio, word-by-word captions synced to speech, film title bar)"
       ],
       "videos_per_day": 1,
-      "note": "Second channel decided 2026-12-03. Accounts to be created by parents (new Google + TikTok). Dan verdict 2026-12-03 evening: Legend (2015) scene video liked, Metropolis classic video rejected and deleted. SceneFlip now produces ONLY real scenes in the Legend style."
+      "note": "Second channel decided 2026-12-03. Accounts to be created by parents (new Google + TikTok). Dan verdict 2026-12-03 evening: Legend (2015) scene video liked, Metropolis classic video rejected and deleted. SceneFlip produces ONLY real scenes in the Legend style. Dan then asked for full autonomy: the system itself chooses films and styles and posts itself, without asking him.",
+      "autonomy": {
+        "film_choice": "program chooses itself: films discovered from viral scene content + built-in list, ranked by viral heat, no repeats, automatic fallback to the next film when a download fails",
+        "style_choice": "program classifies each scene from its real dialogue (action clash / tense dialogue / emotional hit / power move / twist reveal) and picks hook, title angle, caption chunking and accent colour itself",
+        "posting": "full auto: publish-plan clears QC-passed videos and the scheduled run uploads them itself; starts as soon as the SceneFlip accounts are connected"
+      }
     }
   },
   "system": {
@@ -266,6 +271,19 @@
         "issues": [],
         "duration": 48.0
       },
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-03-movie-interstellar-scene",
+      "title": "7 Shocking Truths Behind Mann's Betrayal – Interstellar Tense Dialogue",
+      "channel": "movie",
+      "file": "videos/2026-12-03-movie-interstellar-scene.mp4",
+      "date": "2026-12-03",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": null,
       "youtube_url": "",
       "tiktok_url": ""
     }
