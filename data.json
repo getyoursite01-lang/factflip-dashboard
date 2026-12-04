@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T03:44:07.696120+00:00",
+  "updated": "2026-12-04T12:46:55.539254+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -121,9 +121,36 @@
       "format": "",
       "qc": {
         "pass": true,
-        "score": 100,
-        "issues": [],
-        "duration": 38.5
+        "score": 90,
+        "issues": [
+          "caption sync unverified (no word timings)",
+          "hook too long: 10 words"
+        ],
+        "hard_fails": [],
+        "duration": 38.5,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2265,
+          "duration": 38.5,
+          "audio_mean_db": -27.5,
+          "silences": [],
+          "frames": {
+            "frames": 38,
+            "blank_frames": 0,
+            "frozen_ratio": 0.135,
+            "motion_mean": 27.748,
+            "caption_band_activity": 31.608,
+            "sharpness_median": 2225.5,
+            "sharpness_hi_median": 1198.1,
+            "sharpness_min": 1903.3,
+            "hook_edge_touch": 0,
+            "phash": "1f1f071f0f1e1c04"
+          },
+          "profanity_count": 0
+        },
+        "phash": "1f1f071f0f1e1c04",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -143,13 +170,43 @@
       "file": "videos/2026-12-03-ai-inside-the-supreme-court-fight-5-shocking-moments.mp4",
       "date": "2026-12-03",
       "duration": null,
-      "status": "ready",
+      "status": "skipped",
       "format": "",
       "qc": {
-        "pass": true,
-        "score": 100,
-        "issues": [],
-        "duration": 38.0
+        "pass": false,
+        "score": 85,
+        "issues": [
+          "banned topic in metadata: supreme court",
+          "video bitrate low: 943 kbps",
+          "caption sync unverified (no word timings)"
+        ],
+        "hard_fails": [
+          "banned topic in metadata: supreme court"
+        ],
+        "duration": 38.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 944,
+          "duration": 38.0,
+          "audio_mean_db": -16.1,
+          "silences": [],
+          "frames": {
+            "frames": 38,
+            "blank_frames": 0,
+            "frozen_ratio": 0.27,
+            "motion_mean": 13.197,
+            "caption_band_activity": 11.843,
+            "sharpness_median": 513.8,
+            "sharpness_hi_median": 166.0,
+            "sharpness_min": 230.7,
+            "hook_edge_touch": 0,
+            "phash": "ffff030000001938"
+          },
+          "profanity_count": 0
+        },
+        "phash": "ffff030000001938",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -173,9 +230,35 @@
       "format": "",
       "qc": {
         "pass": true,
-        "score": 100,
-        "issues": [],
-        "duration": 28.0
+        "score": 95,
+        "issues": [
+          "caption sync unverified (no word timings)"
+        ],
+        "hard_fails": [],
+        "duration": 28.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2673,
+          "duration": 28.0,
+          "audio_mean_db": -15.5,
+          "silences": [],
+          "frames": {
+            "frames": 28,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 23.758,
+            "caption_band_activity": 25.548,
+            "sharpness_median": 1397.8,
+            "sharpness_hi_median": 561.6,
+            "sharpness_min": 629.8,
+            "hook_edge_touch": 0,
+            "phash": "000000000003ffff"
+          },
+          "profanity_count": 0
+        },
+        "phash": "000000000003ffff",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -199,9 +282,35 @@
       "format": "",
       "qc": {
         "pass": true,
-        "score": 100,
-        "issues": [],
-        "duration": 46.4
+        "score": 95,
+        "issues": [
+          "caption sync unverified (no word timings)"
+        ],
+        "hard_fails": [],
+        "duration": 46.4,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2872,
+          "duration": 46.4,
+          "audio_mean_db": -20.5,
+          "silences": [],
+          "frames": {
+            "frames": 46,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 19.97,
+            "caption_band_activity": 22.269,
+            "sharpness_median": 1328.2,
+            "sharpness_hi_median": 505.9,
+            "sharpness_min": 420.4,
+            "hook_edge_touch": 499,
+            "phash": "fefefce8c8000000"
+          },
+          "profanity_count": 0
+        },
+        "phash": "fefefce8c8000000",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -225,13 +334,39 @@
       "format": "",
       "qc": {
         "pass": false,
-        "score": 25,
+        "score": 100,
         "issues": [
+          "video bitrate too low: 618 kbps (blurry)",
           "no audio stream",
-          "too short: 8s",
-          "audio level unknown"
+          "too short: 8s"
         ],
-        "duration": 8.0
+        "hard_fails": [
+          "video bitrate too low: 618 kbps (blurry)",
+          "no audio stream",
+          "too short: 8s"
+        ],
+        "duration": 8.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 618,
+          "duration": 8.0,
+          "frames": {
+            "frames": 8,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 5.871,
+            "caption_band_activity": 5.467,
+            "sharpness_median": 3060.7,
+            "sharpness_hi_median": 1363.8,
+            "sharpness_min": 2099.3,
+            "hook_edge_touch": 162,
+            "phash": "c3427d7c3d7cc0ff"
+          },
+          "profanity_count": 0
+        },
+        "phash": "c3427d7c3d7cc0ff",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -255,13 +390,37 @@
       "format": "",
       "qc": {
         "pass": false,
-        "score": 25,
+        "score": 100,
         "issues": [
           "no audio stream",
-          "too short: 8s",
-          "audio level unknown"
+          "too short: 8s"
         ],
-        "duration": 8.0
+        "hard_fails": [
+          "no audio stream",
+          "too short: 8s"
+        ],
+        "duration": 8.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1538,
+          "duration": 8.0,
+          "frames": {
+            "frames": 8,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 9.667,
+            "caption_band_activity": 9.047,
+            "sharpness_median": 2475.2,
+            "sharpness_hi_median": 1160.1,
+            "sharpness_min": 1714.9,
+            "hook_edge_touch": 0,
+            "phash": "ff2300001d3f1f20"
+          },
+          "profanity_count": 0
+        },
+        "phash": "ff2300001d3f1f20",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -285,13 +444,37 @@
       "format": "",
       "qc": {
         "pass": false,
-        "score": 25,
+        "score": 100,
         "issues": [
           "no audio stream",
-          "too short: 8s",
-          "audio level unknown"
+          "too short: 8s"
         ],
-        "duration": 8.0
+        "hard_fails": [
+          "no audio stream",
+          "too short: 8s"
+        ],
+        "duration": 8.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1676,
+          "duration": 8.0,
+          "frames": {
+            "frames": 8,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 20.139,
+            "caption_band_activity": 21.73,
+            "sharpness_median": 4821.5,
+            "sharpness_hi_median": 1549.1,
+            "sharpness_min": 4350.3,
+            "hook_edge_touch": 0,
+            "phash": "ffc1838b808307f3"
+          },
+          "profanity_count": 0
+        },
+        "phash": "ffc1838b808307f3",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -311,13 +494,39 @@
       "file": "videos/2026-12-03-ai-three-impossible-creatures-that-defy-nature.mp4",
       "date": "2026-12-03",
       "duration": 45.7,
-      "status": "ready",
+      "status": "skipped",
       "format": "movie recap (dramatic story narration over cinematic clips)",
       "qc": {
         "pass": true,
-        "score": 100,
-        "issues": [],
-        "duration": 45.7
+        "score": 95,
+        "issues": [
+          "caption sync unverified (no word timings)"
+        ],
+        "hard_fails": [],
+        "duration": 45.7,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2370,
+          "duration": 45.7,
+          "audio_mean_db": -20.1,
+          "silences": [],
+          "frames": {
+            "frames": 46,
+            "blank_frames": 0,
+            "frozen_ratio": 0.178,
+            "motion_mean": 26.42,
+            "caption_band_activity": 31.871,
+            "sharpness_median": 2421.8,
+            "sharpness_hi_median": 907.6,
+            "sharpness_min": 550.9,
+            "hook_edge_touch": 470,
+            "phash": "03fe7e7f7f1e00c7"
+          },
+          "profanity_count": 0
+        },
+        "phash": "03fe7e7f7f1e00c7",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -341,9 +550,35 @@
       "format": "",
       "qc": {
         "pass": true,
-        "score": 100,
-        "issues": [],
-        "duration": 34.0
+        "score": 95,
+        "issues": [
+          "caption sync unverified (no word timings)"
+        ],
+        "hard_fails": [],
+        "duration": 34.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 3130,
+          "duration": 34.0,
+          "audio_mean_db": -15.3,
+          "silences": [],
+          "frames": {
+            "frames": 34,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 26.475,
+            "caption_band_activity": 28.482,
+            "sharpness_median": 961.2,
+            "sharpness_hi_median": 343.3,
+            "sharpness_min": 661.9,
+            "hook_edge_touch": 500,
+            "phash": "ffc0e0f8c000c0e0"
+          },
+          "profanity_count": 0
+        },
+        "phash": "ffc0e0f8c000c0e0",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -369,7 +604,33 @@
         "pass": true,
         "score": 100,
         "issues": [],
-        "duration": 48.0
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2134,
+          "duration": 48.0,
+          "audio_mean_db": -24.2,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 42.141,
+            "caption_band_activity": 43.369,
+            "sharpness_median": 1042.9,
+            "sharpness_hi_median": 412.4,
+            "sharpness_min": 376.2,
+            "hook_edge_touch": 0,
+            "phash": "00f0702f00ff3f00"
+          },
+          "profanity_count": 1,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "00f0702f00ff3f00",
+        "profanity_count": 1,
+        "age_risk": false
       },
       "film": "",
       "style": "",
@@ -393,9 +654,40 @@
       "format": "real movie scene",
       "qc": {
         "pass": true,
-        "score": 100,
-        "issues": [],
-        "duration": 48.0
+        "score": 95,
+        "issues": [
+          "audio quiet: -31 dB mean"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2676,
+          "duration": 48.0,
+          "audio_mean_db": -31.1,
+          "silences": [
+            5.7,
+            2.6
+          ],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 45.893,
+            "caption_band_activity": 45.257,
+            "sharpness_median": 1577.5,
+            "sharpness_hi_median": 587.8,
+            "sharpness_min": 937.0,
+            "hook_edge_touch": 31,
+            "phash": "81ffff8f07002c0e"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "81ffff8f07002c0e",
+        "profanity_count": 0,
+        "age_risk": false
       },
       "film": "Interstellar",
       "style": "tense_dialogue",
