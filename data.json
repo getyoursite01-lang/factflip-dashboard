@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T01:34:39.161925+00:00",
+  "updated": "2026-12-04T01:35:06.157088+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -283,7 +283,12 @@
       "duration": null,
       "status": "ready",
       "format": "real movie scene",
-      "qc": null,
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "duration": 48.0
+      },
       "youtube_url": "",
       "tiktok_url": ""
     }
