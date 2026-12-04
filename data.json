@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:28:11.100372+00:00",
+  "updated": "2026-12-04T23:39:35.857352+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -745,6 +745,60 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-04-movie-san-andreas-scene",
+      "title": "7 Tense Moments in San Andreas That Will Make Your Heart Race",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-04-movie-san-andreas-scene.mp4",
+      "date": "2026-12-04",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "caption sync drift 1.0s"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2507,
+          "duration": 48.0,
+          "audio_mean_db": -12.6,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 39.912,
+            "caption_band_activity": 48.138,
+            "sharpness_median": 1009.8,
+            "sharpness_hi_median": 336.1,
+            "sharpness_min": 540.3,
+            "hook_edge_touch": 362,
+            "phash": "00ff8f8704060300"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.98,
+          "caption_coverage": 1.0
+        },
+        "phash": "00ff8f8704060300",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "San Andreas",
+      "style": "tense_dialogue",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
