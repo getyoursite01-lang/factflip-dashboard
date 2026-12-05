@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:01:36.778530+00:00",
+  "updated": "2026-12-05T22:11:23.210107+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -806,6 +806,60 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/5co3AIqpkJQ",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7715600229524966670"
+    },
+    {
+      "id": "2026-12-05-ai-5-deep-sea-facts-that-will-blow-your-mind",
+      "title": "5 Deep‑Sea Facts That Will Blow Your Mind",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-05-ai-5-deep-sea-facts-that-will-blow-your-mind.mp4",
+      "date": "2026-12-05",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "2 blank frames"
+        ],
+        "hard_fails": [],
+        "duration": 47.7,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2950,
+          "duration": 47.7,
+          "audio_mean_db": -24.3,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 2,
+            "frozen_ratio": 0.043,
+            "motion_mean": 23.981,
+            "caption_band_activity": 35.674,
+            "sharpness_median": 2320.1,
+            "sharpness_hi_median": 587.4,
+            "sharpness_min": 225.1,
+            "hook_edge_touch": 648,
+            "phash": "0000b7ffff6e1c3c"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "0000b7ffff6e1c3c",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
