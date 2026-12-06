@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:56:26.065313+00:00",
+  "updated": "2026-12-06T13:55:40.129608+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -915,6 +915,63 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/ZOFup2pM-P8",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7715978573890342158"
+    },
+    {
+      "id": "2026-12-06-ai-5-seconds-5-minutes-1-impossible-escape-the-loop-t",
+      "title": "5 Seconds, 5 Minutes, 1 Impossible Escape – The Loop that Saved a War",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-06-ai-5-seconds-5-minutes-1-impossible-escape-the-loop-t.mp4",
+      "date": "2026-12-06",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "4 blank frames",
+          "weak spoken hook score 44/100"
+        ],
+        "hard_fails": [],
+        "duration": 48.2,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2680,
+          "duration": 48.2,
+          "audio_mean_db": -21.1,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 4,
+            "frozen_ratio": 0.0,
+            "motion_mean": 22.062,
+            "caption_band_activity": 33.854,
+            "sharpness_median": 1011.6,
+            "sharpness_hi_median": 333.1,
+            "sharpness_min": 134.7,
+            "hook_edge_touch": 52,
+            "phash": "0000000064e2ffff"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 44,
+          "hook_formula": "Contrarian Flip"
+        },
+        "phash": "0000000064e2ffff",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
