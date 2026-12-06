@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:44:32.583638+00:00",
+  "updated": "2026-12-06T18:50:18.667062+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1037,7 +1037,7 @@
       "file": "videos/2026-12-06-movie-final-destination-2-scene.mp4",
       "date": "2026-12-06",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -1081,8 +1081,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/4iQsLSd3mQw",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7716264909906005261"
     }
   ],
   "learnings": {
