@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:15:14.153466+00:00",
+  "updated": "2026-12-06T18:30:56.905200+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -924,7 +924,7 @@
       "file": "videos/2026-12-06-ai-5-seconds-5-minutes-1-impossible-escape-the-loop-t.mp4",
       "date": "2026-12-06",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -970,8 +970,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://www.youtube.com/shorts/7rWKlV3n_SU",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7716255066583272718"
     },
     {
       "id": "2026-12-06-ai-3-impossible-animals-that-actually-live-1-will-sho",
@@ -981,7 +981,7 @@
       "file": "videos/2026-12-06-ai-3-impossible-animals-that-actually-live-1-will-sho.mp4",
       "date": "2026-12-06",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -1026,8 +1026,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://www.youtube.com/shorts/O7-vmhGtiA4",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7716255902541647117"
     }
   ],
   "learnings": {
