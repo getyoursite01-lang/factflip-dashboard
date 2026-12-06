@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:09:07.911355+00:00",
+  "updated": "2026-12-06T00:19:34.904416+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -869,7 +869,7 @@
       "file": "videos/2026-12-06-movie-the-super-mario-bros-movie-scene.mp4",
       "date": "2026-12-06",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -913,8 +913,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/ZOFup2pM-P8",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7715978573890342158"
     }
   ],
   "learnings": {
