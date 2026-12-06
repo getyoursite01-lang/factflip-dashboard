@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:01:32.650696+00:00",
+  "updated": "2026-12-06T22:11:18.083812+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1083,6 +1083,63 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/4iQsLSd3mQw",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7716264909906005261"
+    },
+    {
+      "id": "2026-12-06-ai-3-mind-blowing-facts-about-your-brain-that-change-",
+      "title": "3 Mind‑Blowing Facts About Your Brain That Change Everything",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-06-ai-3-mind-blowing-facts-about-your-brain-that-change-.mp4",
+      "date": "2026-12-06",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "4 blank frames",
+          "weak spoken hook score 50/100"
+        ],
+        "hard_fails": [],
+        "duration": 44.4,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2334,
+          "duration": 44.4,
+          "audio_mean_db": -24.2,
+          "silences": [],
+          "frames": {
+            "frames": 44,
+            "blank_frames": 4,
+            "frozen_ratio": 0.023,
+            "motion_mean": 48.957,
+            "caption_band_activity": 53.81,
+            "sharpness_median": 1222.7,
+            "sharpness_hi_median": 392.7,
+            "sharpness_min": 292.2,
+            "hook_edge_touch": 0,
+            "phash": "000000007e2c0000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 50,
+          "hook_formula": "Contrarian Flip"
+        },
+        "phash": "000000007e2c0000",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
