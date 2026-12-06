@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:33:46.765062+00:00",
+  "updated": "2026-12-06T04:56:26.065313+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -278,7 +278,7 @@
       "file": "videos/2026-12-02-ai-7-insane-things-that-happen-when-gravity-vanishes-.mp4",
       "date": "2026-12-02",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -319,8 +319,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/pHPewb8WuTM",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7716048517420141837"
     },
     {
       "id": "2026-12-02-memes-27-seconds-that-ll-make-you-hate-group-chats-forev",
@@ -546,7 +546,7 @@
       "file": "videos/2026-12-03-ai-7-shocking-changes-if-the-ocean-disappeared-for-24.mp4",
       "date": "2026-12-03",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -587,8 +587,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/HurJijGDXHw",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7716049062956584205"
     },
     {
       "id": "2026-12-03-movie-legend-scene",
@@ -707,7 +707,7 @@
       "file": "videos/2026-12-04-ai-5-minutes-inside-a-black-hole-the-impossible-escap.mp4",
       "date": "2026-12-04",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -750,8 +750,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/WoYOr5gcJNE",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7716049627052657934"
     },
     {
       "id": "2026-12-04-movie-san-andreas-scene",
@@ -815,7 +815,7 @@
       "file": "videos/2026-12-05-ai-5-deep-sea-facts-that-will-blow-your-mind.mp4",
       "date": "2026-12-05",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -858,8 +858,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/bgrXCAT48Ks",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7716050233842699533"
     },
     {
       "id": "2026-12-06-movie-the-super-mario-bros-movie-scene",
