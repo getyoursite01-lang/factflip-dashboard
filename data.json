@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:28:11.843360+00:00",
+  "updated": "2026-12-06T23:38:08.244346+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1140,6 +1140,62 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/YpsTQT1NPZQ",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7716317981654994189"
+    },
+    {
+      "id": "2026-12-06-movie-american-made-scene",
+      "title": "American Made - 5 Tense Seconds That Could Kill You",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-06-movie-american-made-scene.mp4",
+      "date": "2026-12-06",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 80,
+        "issues": [
+          "audio quiet: -30 dB mean",
+          "caption sync drift 1.0s",
+          "scene hook too long: 29 chars"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2581,
+          "duration": 48.0,
+          "audio_mean_db": -30.1,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 37.879,
+            "caption_band_activity": 42.199,
+            "sharpness_median": 1626.9,
+            "sharpness_hi_median": 568.1,
+            "sharpness_min": 601.4,
+            "hook_edge_touch": 137,
+            "phash": "ffffffe000000700"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.98,
+          "caption_coverage": 0.93
+        },
+        "phash": "ffffffe000000700",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "American Made",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
