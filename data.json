@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:05:39.891859+00:00",
+  "updated": "2026-12-06T17:15:14.153466+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -960,6 +960,62 @@
           "hook_formula": "Contrarian Flip"
         },
         "phash": "0000000064e2ffff",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-06-ai-3-impossible-animals-that-actually-live-1-will-sho",
+      "title": "3 Impossible Animals That Actually Live – #1 Will Shock You",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-06-ai-3-impossible-animals-that-actually-live-1-will-sho.mp4",
+      "date": "2026-12-06",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "weak spoken hook score 42/100"
+        ],
+        "hard_fails": [],
+        "duration": 40.9,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2466,
+          "duration": 40.9,
+          "audio_mean_db": -24.5,
+          "silences": [],
+          "frames": {
+            "frames": 41,
+            "blank_frames": 1,
+            "frozen_ratio": 0.0,
+            "motion_mean": 21.466,
+            "caption_band_activity": 30.484,
+            "sharpness_median": 1158.7,
+            "sharpness_hi_median": 392.9,
+            "sharpness_min": 423.1,
+            "hook_edge_touch": 44,
+            "phash": "00e0f8fcfcf0f080"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 42,
+          "hook_formula": "The Direct Address"
+        },
+        "phash": "00e0f8fcfcf0f080",
         "profanity_count": 0,
         "age_risk": false
       },
