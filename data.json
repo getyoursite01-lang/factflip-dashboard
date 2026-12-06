@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:38:08.186095+00:00",
+  "updated": "2026-12-06T18:44:32.583638+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1028,6 +1028,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://www.youtube.com/shorts/O7-vmhGtiA4",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7716255902541647117"
+    },
+    {
+      "id": "2026-12-06-movie-final-destination-2-scene",
+      "title": "Final Destination 2 – Deadly Window Panic That Will Haunt You",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-06-movie-final-destination-2-scene.mp4",
+      "date": "2026-12-06",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "audio quiet: -30 dB mean",
+          "caption sync drift 0.8s"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2056,
+          "duration": 48.0,
+          "audio_mean_db": -29.9,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 39.78,
+            "caption_band_activity": 46.156,
+            "sharpness_median": 1815.1,
+            "sharpness_hi_median": 570.8,
+            "sharpness_min": 814.8,
+            "hook_edge_touch": 264,
+            "phash": "00080f0f0f43c33f"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.82,
+          "caption_coverage": 1.0
+        },
+        "phash": "00080f0f0f43c33f",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "Final Destination 2",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
