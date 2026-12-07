@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T22:01:39.558118+00:00",
+  "updated": "2026-12-07T22:10:26.048629+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1300,6 +1300,63 @@
       },
       "film": "Greyhound",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-07-ai-5-secrets-about-the-moon-landing-that-will-blow-yo",
+      "title": "5 Secrets About the Moon Landing That Will Blow Your Mind",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-07-ai-5-secrets-about-the-moon-landing-that-will-blow-yo.mp4",
+      "date": "2026-12-07",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "5 blank frames",
+          "weak spoken hook score 54/100"
+        ],
+        "hard_fails": [],
+        "duration": 49.9,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1764,
+          "duration": 49.9,
+          "audio_mean_db": -24.7,
+          "silences": [],
+          "frames": {
+            "frames": 50,
+            "blank_frames": 5,
+            "frozen_ratio": 0.082,
+            "motion_mean": 20.186,
+            "caption_band_activity": 32.096,
+            "sharpness_median": 1192.0,
+            "sharpness_hi_median": 578.5,
+            "sharpness_min": 177.4,
+            "hook_edge_touch": 0,
+            "phash": "0018103838fefe00"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 54,
+          "hook_formula": "The Question"
+        },
+        "phash": "0018103838fefe00",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
