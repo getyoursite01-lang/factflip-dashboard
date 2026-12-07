@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:28:40.183489+00:00",
+  "updated": "2026-12-07T23:36:03.141830+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1357,6 +1357,60 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-07-movie-john-wick-scene",
+      "title": "5 Shocking Secrets Behind John Wick’s Pencil Killing Scene",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-07-movie-john-wick-scene.mp4",
+      "date": "2026-12-07",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "video bitrate low: 1344 kbps"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1344,
+          "duration": 48.0,
+          "audio_mean_db": -21.4,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 13.142,
+            "caption_band_activity": 20.534,
+            "sharpness_median": 1143.2,
+            "sharpness_hi_median": 415.4,
+            "sharpness_min": 455.6,
+            "hook_edge_touch": 0,
+            "phash": "007338193f1f1f00"
+          },
+          "profanity_count": 1,
+          "sync_drift_s": 0.06,
+          "caption_coverage": 1.0
+        },
+        "phash": "007338193f1f1f00",
+        "profanity_count": 1,
+        "age_risk": false
+      },
+      "film": "John Wick",
+      "style": "tense_dialogue",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
