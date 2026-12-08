@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:38:13.617909+00:00",
+  "updated": "2026-12-08T18:44:12.976916+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1467,6 +1467,66 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-08-movie-falling-down-scene",
+      "title": "7 Shocking Truths in Falling Down’s Most Heart‑Wrenching Scene (1993)",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-08-movie-falling-down-scene.mp4",
+      "date": "2026-12-08",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "audio quiet: -31 dB mean",
+          "scene hook too long: 31 chars"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1927,
+          "duration": 48.0,
+          "audio_mean_db": -31.2,
+          "silences": [
+            6.3,
+            3.1,
+            2.1,
+            2.5
+          ],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 31.817,
+            "caption_band_activity": 43.327,
+            "sharpness_median": 1137.1,
+            "sharpness_hi_median": 404.3,
+            "sharpness_min": 589.7,
+            "hook_edge_touch": 422,
+            "phash": "00ffff875fffff00"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.36,
+          "caption_coverage": 1.0
+        },
+        "phash": "00ffff875fffff00",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "Falling Down",
+      "style": "emotional_hit",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
