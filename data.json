@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T23:28:17.366512+00:00",
+  "updated": "2026-12-08T23:55:48.451652+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1583,6 +1583,60 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-08-movie-the-avengers-scene",
+      "title": "5 Insane Power Moves in The Avengers (2012) – Loki Owns the Room",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-08-movie-the-avengers-scene.mp4",
+      "date": "2026-12-08",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "audio quiet: -34 dB mean"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2418,
+          "duration": 48.0,
+          "audio_mean_db": -33.7,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 29.505,
+            "caption_band_activity": 40.115,
+            "sharpness_median": 1272.4,
+            "sharpness_hi_median": 444.7,
+            "sharpness_min": 779.5,
+            "hook_edge_touch": 122,
+            "phash": "fffff7c3809e0004"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "fffff7c3809e0004",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "The Avengers",
+      "style": "power_move",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
