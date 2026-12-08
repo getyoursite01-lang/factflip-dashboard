@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:19:12.522612+00:00",
+  "updated": "2026-12-08T18:38:13.617909+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1427,7 +1427,7 @@
       "file": "videos/2026-12-08-ai-7-insane-seconds-when-gravity-vanished-the-ultimat.mp4",
       "date": "2026-12-08",
       "duration": null,
-      "status": "ready",
+      "status": "skipped",
       "format": "",
       "qc": {
         "pass": true,
