@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:01:46.425782+00:00",
+  "updated": "2026-12-08T22:13:03.901460+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1527,6 +1527,62 @@
       },
       "film": "Falling Down",
       "style": "emotional_hit",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-08-ai-5-shocking-facts-about-the-deepest-hole-on-earth",
+      "title": "5 Shocking Facts About the Deepest Hole on Earth",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-08-ai-5-shocking-facts-about-the-deepest-hole-on-earth.mp4",
+      "date": "2026-12-08",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "weak spoken hook score 45/100"
+        ],
+        "hard_fails": [],
+        "duration": 48.3,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 3161,
+          "duration": 48.3,
+          "audio_mean_db": -24.3,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 29.583,
+            "caption_band_activity": 37.088,
+            "sharpness_median": 1745.2,
+            "sharpness_hi_median": 679.6,
+            "sharpness_min": 341.7,
+            "hook_edge_touch": 636,
+            "phash": "fffffff08080e0e0"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 45,
+          "hook_formula": "Unclassified"
+        },
+        "phash": "fffffff08080e0e0",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
