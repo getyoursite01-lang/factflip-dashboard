@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:05:29.269263+00:00",
+  "updated": "2026-12-08T17:18:02.393900+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1411,6 +1411,62 @@
       },
       "film": "John Wick",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-08-ai-7-insane-seconds-when-gravity-vanished-the-ultimat",
+      "title": "7 Insane Seconds When Gravity Vanished – The Ultimate Survival Countdown",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-08-ai-7-insane-seconds-when-gravity-vanished-the-ultimat.mp4",
+      "date": "2026-12-08",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "weak spoken hook score 40/100"
+        ],
+        "hard_fails": [],
+        "duration": 42.3,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 3156,
+          "duration": 42.3,
+          "audio_mean_db": -21.2,
+          "silences": [],
+          "frames": {
+            "frames": 42,
+            "blank_frames": 0,
+            "frozen_ratio": 0.049,
+            "motion_mean": 44.726,
+            "caption_band_activity": 45.136,
+            "sharpness_median": 1186.1,
+            "sharpness_hi_median": 387.6,
+            "sharpness_min": 822.6,
+            "hook_edge_touch": 705,
+            "phash": "bf0010ffff007001"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 40,
+          "hook_formula": "Unclassified"
+        },
+        "phash": "bf0010ffff007001",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
