@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T23:28:22.652892+00:00",
+  "updated": "2026-12-09T23:48:31.470633+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1807,6 +1807,61 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-09-movie-moneyball-scene",
+      "title": "5 Insane Math Tactics in Moneyball That Threaten Everything",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-09-movie-moneyball-scene.mp4",
+      "date": "2026-12-09",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "audio quiet: -28 dB mean",
+          "caption sync drift 1.2s"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1680,
+          "duration": 48.0,
+          "audio_mean_db": -28.5,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 21.088,
+            "caption_band_activity": 29.975,
+            "sharpness_median": 1206.9,
+            "sharpness_hi_median": 492.4,
+            "sharpness_min": 569.7,
+            "hook_edge_touch": 222,
+            "phash": "ffc3c1c1f0e00000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 1.18,
+          "caption_coverage": 1.0
+        },
+        "phash": "ffc3c1c1f0e00000",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "Moneyball",
+      "style": "tense_dialogue",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
