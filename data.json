@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T22:01:45.069258+00:00",
+  "updated": "2026-12-09T22:25:47.498796+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1746,6 +1746,67 @@
       },
       "film": "Battleship",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-09-ai-7-insane-moments-when-a-pilot-got-stuck-in-a-time-",
+      "title": "7 Insane Moments When a Pilot Got Stuck in a Time Loop",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-09-ai-7-insane-moments-when-a-pilot-got-stuck-in-a-time-.mp4",
+      "date": "2026-12-09",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": false,
+        "score": 80,
+        "issues": [
+          "near-duplicate of published video: American Made - 5 Tense Seconds That Cou",
+          "duration outside sweet spot: 61s",
+          "3 blank frames",
+          "weak spoken hook score 44/100"
+        ],
+        "hard_fails": [
+          "near-duplicate of published video: American Made - 5 Tense Seconds That Cou"
+        ],
+        "duration": 61.4,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 3143,
+          "duration": 61.4,
+          "audio_mean_db": -21.1,
+          "silences": [],
+          "frames": {
+            "frames": 61,
+            "blank_frames": 3,
+            "frozen_ratio": 0.05,
+            "motion_mean": 45.612,
+            "caption_band_activity": 52.677,
+            "sharpness_median": 1507.7,
+            "sharpness_hi_median": 514.1,
+            "sharpness_min": 432.2,
+            "hook_edge_touch": 229,
+            "phash": "ffffffe0c0004000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 44,
+          "hook_formula": "Contrarian Flip"
+        },
+        "phash": "ffffffe0c0004000",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
