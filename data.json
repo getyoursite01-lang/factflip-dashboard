@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T18:48:05.351370+00:00",
+  "updated": "2026-12-09T18:53:34.730273+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1373,7 +1373,7 @@
       "file": "videos/2026-12-07-movie-john-wick-scene.mp4",
       "date": "2026-12-07",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -1416,8 +1416,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/AMY1UBXI0oA",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7717379201506020639"
     },
     {
       "id": "2026-12-08-ai-7-insane-seconds-when-gravity-vanished-the-ultimat",
