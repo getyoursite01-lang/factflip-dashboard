@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:05:33.084651+00:00",
+  "updated": "2026-12-09T17:19:10.222986+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1637,6 +1637,63 @@
       },
       "film": "The Avengers",
       "style": "power_move",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-09-ai-5-shocking-facts-that-prove-space-travel-is-cheape",
+      "title": "5 Shocking Facts That Prove Space Travel Is Cheaper Than You Think",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-09-ai-5-shocking-facts-that-prove-space-travel-is-cheape.mp4",
+      "date": "2026-12-09",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "6 blank frames",
+          "weak spoken hook score 47/100"
+        ],
+        "hard_fails": [],
+        "duration": 51.3,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2777,
+          "duration": 51.3,
+          "audio_mean_db": -24.5,
+          "silences": [],
+          "frames": {
+            "frames": 51,
+            "blank_frames": 6,
+            "frozen_ratio": 0.0,
+            "motion_mean": 33.082,
+            "caption_band_activity": 39.441,
+            "sharpness_median": 962.9,
+            "sharpness_hi_median": 373.5,
+            "sharpness_min": 167.4,
+            "hook_edge_touch": 287,
+            "phash": "000007fffffe8000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 47,
+          "hook_formula": "Unclassified"
+        },
+        "phash": "000007fffffe8000",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
