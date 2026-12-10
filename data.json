@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:05:40.400769+00:00",
+  "updated": "2026-12-10T17:18:03.087814+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1862,6 +1862,63 @@
       },
       "film": "Moneyball",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-10-ai-7-insane-facts-if-dinosaurs-returned-tomorrow",
+      "title": "7 Insane Facts If Dinosaurs Returned Tomorrow",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-10-ai-7-insane-facts-if-dinosaurs-returned-tomorrow.mp4",
+      "date": "2026-12-10",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "duration outside sweet spot: 66s",
+          "4 blank frames"
+        ],
+        "hard_fails": [],
+        "duration": 66.2,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1805,
+          "duration": 66.2,
+          "audio_mean_db": -24.1,
+          "silences": [],
+          "frames": {
+            "frames": 66,
+            "blank_frames": 4,
+            "frozen_ratio": 0.015,
+            "motion_mean": 26.871,
+            "caption_band_activity": 35.164,
+            "sharpness_median": 1421.8,
+            "sharpness_hi_median": 413.4,
+            "sharpness_min": 139.8,
+            "hook_edge_touch": 120,
+            "phash": "3fffffff0000cf00"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 60,
+          "hook_formula": "The Question"
+        },
+        "phash": "3fffffff0000cf00",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
