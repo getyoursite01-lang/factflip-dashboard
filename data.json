@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:34:04.112228+00:00",
+  "updated": "2026-12-10T23:39:13.904802+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1710,7 +1710,7 @@
       "file": "videos/2026-12-09-movie-battleship-scene.mp4",
       "date": "2026-12-09",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -1751,8 +1751,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/v1CeY4SPJuk",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7717823898447908110"
     },
     {
       "id": "2026-12-09-ai-7-insane-moments-when-a-pilot-got-stuck-in-a-time-",
