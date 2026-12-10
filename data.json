@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:01:45.552945+00:00",
+  "updated": "2026-12-10T22:10:54.589385+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1973,6 +1973,62 @@
       },
       "film": "X+Y",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-10-ai-7-shocking-things-that-happen-when-animals-talk-fo",
+      "title": "7 Shocking Things That Happen When Animals Talk for a Week",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-10-ai-7-shocking-things-that-happen-when-animals-talk-fo.mp4",
+      "date": "2026-12-10",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "weak spoken hook score 54/100"
+        ],
+        "hard_fails": [],
+        "duration": 52.1,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1802,
+          "duration": 52.1,
+          "audio_mean_db": -24.2,
+          "silences": [],
+          "frames": {
+            "frames": 52,
+            "blank_frames": 0,
+            "frozen_ratio": 0.039,
+            "motion_mean": 24.52,
+            "caption_band_activity": 33.711,
+            "sharpness_median": 1352.6,
+            "sharpness_hi_median": 593.4,
+            "sharpness_min": 780.9,
+            "hook_edge_touch": 16,
+            "phash": "ffff7f0000000000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 54,
+          "hook_formula": "The Question"
+        },
+        "phash": "ffff7f0000000000",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
