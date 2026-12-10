@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:18:03.087814+00:00",
+  "updated": "2026-12-10T17:23:26.941839+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1543,7 +1543,7 @@
       "file": "videos/2026-12-08-ai-5-shocking-facts-about-the-deepest-hole-on-earth.mp4",
       "date": "2026-12-08",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -1588,8 +1588,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/KAgPUXqhtNw",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7717726877820931341"
     },
     {
       "id": "2026-12-08-movie-the-avengers-scene",
