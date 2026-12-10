@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:38:19.861066+00:00",
+  "updated": "2026-12-10T18:50:10.905926+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1919,6 +1919,60 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-10-movie-x-y-scene",
+      "title": "5 Shocking Secrets in X+Y’s Tense Dialogue Scene",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-10-movie-x-y-scene.mp4",
+      "date": "2026-12-10",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "3 blank frames"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1979,
+          "duration": 48.0,
+          "audio_mean_db": -19.8,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 3,
+            "frozen_ratio": 0.0,
+            "motion_mean": 27.242,
+            "caption_band_activity": 44.109,
+            "sharpness_median": 861.6,
+            "sharpness_hi_median": 352.1,
+            "sharpness_min": 279.4,
+            "hook_edge_touch": 310,
+            "phash": "00ffffff7c7c4000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.1,
+          "caption_coverage": 0.99
+        },
+        "phash": "00ffffff7c7c4000",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "X+Y",
+      "style": "tense_dialogue",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
