@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:50:10.905926+00:00",
+  "updated": "2026-12-10T18:56:24.047602+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1599,7 +1599,7 @@
       "file": "videos/2026-12-08-movie-the-avengers-scene.mp4",
       "date": "2026-12-08",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -1642,8 +1642,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/JDHlqBzfGHg",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7717750615555706126"
     },
     {
       "id": "2026-12-09-ai-5-shocking-facts-that-prove-space-travel-is-cheape",
