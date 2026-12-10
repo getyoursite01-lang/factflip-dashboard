@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:28:20.402898+00:00",
+  "updated": "2026-12-10T23:34:04.112228+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2029,6 +2029,58 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-10-movie-mean-girls-scene",
+      "title": "7 Shocking Secrets Hidden in Mean Girls’ Lunch Invitation Scene",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-10-movie-mean-girls-scene.mp4",
+      "date": "2026-12-10",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1793,
+          "duration": 48.0,
+          "audio_mean_db": -23.9,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 1,
+            "frozen_ratio": 0.234,
+            "motion_mean": 24.375,
+            "caption_band_activity": 30.729,
+            "sharpness_median": 1397.9,
+            "sharpness_hi_median": 410.0,
+            "sharpness_min": 530.8,
+            "hook_edge_touch": 303,
+            "phash": "00ffc7e7fffff800"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "00ffc7e7fffff800",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "Mean Girls",
+      "style": "tense_dialogue",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
