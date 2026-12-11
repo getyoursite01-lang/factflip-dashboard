@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:01:49.793837+00:00",
+  "updated": "2026-12-11T22:12:26.963394+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2135,6 +2135,63 @@
       },
       "film": "Life",
       "style": "emotional_hit",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-11-ai-5-insane-moments-that-turned-the-heist-upside-down",
+      "title": "5 Insane Moments That Turned The Heist Upside Down",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-11-ai-5-insane-moments-that-turned-the-heist-upside-down.mp4",
+      "date": "2026-12-11",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "3 blank frames",
+          "weak spoken hook score 52/100"
+        ],
+        "hard_fails": [],
+        "duration": 49.3,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2250,
+          "duration": 49.3,
+          "audio_mean_db": -21.1,
+          "silences": [],
+          "frames": {
+            "frames": 49,
+            "blank_frames": 3,
+            "frozen_ratio": 0.021,
+            "motion_mean": 63.904,
+            "caption_band_activity": 69.119,
+            "sharpness_median": 1759.5,
+            "sharpness_hi_median": 849.1,
+            "sharpness_min": 326.6,
+            "hook_edge_touch": 571,
+            "phash": "ff0000000fffff05"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 52,
+          "hook_formula": "Unclassified"
+        },
+        "phash": "ff0000000fffff05",
+        "profanity_count": 0,
+        "age_risk": false
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
