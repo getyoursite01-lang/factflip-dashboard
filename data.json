@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:51:41.160635+00:00",
+  "updated": "2026-12-11T18:58:53.682771+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1823,7 +1823,7 @@
       "file": "videos/2026-12-09-movie-moneyball-scene.mp4",
       "date": "2026-12-09",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -1867,8 +1867,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/Ci92f2CaZtQ",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7718122462763863309"
     },
     {
       "id": "2026-12-10-ai-7-insane-facts-if-dinosaurs-returned-tomorrow",
