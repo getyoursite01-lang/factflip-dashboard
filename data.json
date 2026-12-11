@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:18:36.576219+00:00",
+  "updated": "2026-12-11T17:25:19.835792+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1878,7 +1878,7 @@
       "file": "videos/2026-12-10-ai-7-insane-facts-if-dinosaurs-returned-tomorrow.mp4",
       "date": "2026-12-10",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -1924,8 +1924,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/MTIDnXvuBsA",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7718098259138317582"
     },
     {
       "id": "2026-12-10-movie-x-y-scene",
