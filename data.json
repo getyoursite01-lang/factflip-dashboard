@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:28:21.554741+00:00",
+  "updated": "2026-12-11T23:41:55.472509+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2192,6 +2192,67 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-11-movie-american-heist-scene",
+      "title": "7 Shocking Secrets in American Heist’s Tense Dialogue Scene",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-11-movie-american-heist-scene.mp4",
+      "date": "2026-12-11",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "audio quiet: -33 dB mean",
+          "scene hook too long: 36 chars"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1888,
+          "duration": 48.0,
+          "audio_mean_db": -33.3,
+          "silences": [
+            2.1,
+            2.7,
+            2.6,
+            2.7,
+            2.9
+          ],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 1,
+            "frozen_ratio": 0.0,
+            "motion_mean": 15.318,
+            "caption_band_activity": 22.615,
+            "sharpness_median": 1071.0,
+            "sharpness_hi_median": 406.0,
+            "sharpness_min": 569.8,
+            "hook_edge_touch": 327,
+            "phash": "7ae3c3c303010100"
+          },
+          "profanity_count": 1,
+          "sync_drift_s": 0.22,
+          "caption_coverage": 1.0
+        },
+        "phash": "7ae3c3c303010100",
+        "profanity_count": 1,
+        "age_risk": false
+      },
+      "film": "American Heist",
+      "style": "tense_dialogue",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
