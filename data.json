@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:38:18.656719+00:00",
+  "updated": "2026-12-11T18:51:41.160635+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2081,6 +2081,60 @@
       },
       "film": "Mean Girls",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-11-movie-life-scene",
+      "title": "5 Heart‑Crushing Truths in Life (1999) | Emotional Hit",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-11-movie-life-scene.mp4",
+      "date": "2026-12-11",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "audio quiet: -31 dB mean"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2902,
+          "duration": 48.0,
+          "audio_mean_db": -30.9,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 27.33,
+            "caption_band_activity": 32.706,
+            "sharpness_median": 1322.8,
+            "sharpness_hi_median": 330.4,
+            "sharpness_min": 601.2,
+            "hook_edge_touch": 177,
+            "phash": "c1ffd9180307e1e1"
+          },
+          "profanity_count": 1,
+          "sync_drift_s": 0.52,
+          "caption_coverage": 1.0
+        },
+        "phash": "c1ffd9180307e1e1",
+        "profanity_count": 1,
+        "age_risk": false
+      },
+      "film": "Life",
+      "style": "emotional_hit",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
