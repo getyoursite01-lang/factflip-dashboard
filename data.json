@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:12:26.963394+00:00",
+  "updated": "2026-12-11T22:17:39.285124+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1989,7 +1989,7 @@
       "file": "videos/2026-12-10-ai-7-shocking-things-that-happen-when-animals-talk-fo.mp4",
       "date": "2026-12-10",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -2034,8 +2034,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/FU4L_cA56fA",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7718173674284584206"
     },
     {
       "id": "2026-12-10-movie-mean-girls-scene",
