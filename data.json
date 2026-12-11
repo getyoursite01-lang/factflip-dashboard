@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:41:55.472509+00:00",
+  "updated": "2026-12-11T23:48:28.671783+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1935,7 +1935,7 @@
       "file": "videos/2026-12-10-movie-x-y-scene.mp4",
       "date": "2026-12-10",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -1978,8 +1978,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/X_Y5rJ2NCZY",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7718197113854725390"
     },
     {
       "id": "2026-12-10-ai-7-shocking-things-that-happen-when-animals-talk-fo",
