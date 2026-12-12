@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:05:33.406759+00:00",
+  "updated": "2026-12-12T17:16:27.728820+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2253,6 +2253,64 @@
       },
       "film": "American Heist",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-12-ai-7-shocking-body-facts-you-ve-never-heard",
+      "title": "7 Shocking Body Facts You’ve Never Heard",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-12-ai-7-shocking-body-facts-you-ve-never-heard.mp4",
+      "date": "2026-12-12",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "5 blank frames",
+          "weak spoken hook score 50/100"
+        ],
+        "hard_fails": [],
+        "duration": 50.7,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2834,
+          "duration": 50.7,
+          "audio_mean_db": -24.6,
+          "silences": [],
+          "frames": {
+            "frames": 51,
+            "blank_frames": 5,
+            "frozen_ratio": 0.0,
+            "motion_mean": 31.009,
+            "caption_band_activity": 41.795,
+            "sharpness_median": 1657.9,
+            "sharpness_hi_median": 506.2,
+            "sharpness_min": 573.1,
+            "hook_edge_touch": 0,
+            "phash": "007fffdfdffc8c04"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 50,
+          "hook_formula": "The Superlative"
+        },
+        "phash": "007fffdfdffc8c04",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 3
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
