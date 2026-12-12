@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:16:27.728820+00:00",
+  "updated": "2026-12-12T17:22:40.920100+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -1762,20 +1762,17 @@
       "file": "videos/2026-12-09-ai-7-insane-moments-when-a-pilot-got-stuck-in-a-time-.mp4",
       "date": "2026-12-09",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
-        "pass": false,
+        "pass": true,
         "score": 80,
         "issues": [
-          "near-duplicate of published video: American Made - 5 Tense Seconds That Cou",
           "duration outside sweet spot: 61s",
           "3 blank frames",
           "weak spoken hook score 44/100"
         ],
-        "hard_fails": [
-          "near-duplicate of published video: American Made - 5 Tense Seconds That Cou"
-        ],
+        "hard_fails": [],
         "duration": 61.4,
         "checks": {
           "fps": 30.0,
@@ -1803,7 +1800,8 @@
         },
         "phash": "ffffffe0c0004000",
         "profanity_count": 0,
-        "age_risk": false
+        "age_risk": false,
+        "qc_version": 3
       },
       "film": "",
       "style": "",
@@ -1812,8 +1810,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/V4rujRSSk-Q",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7718468834969128205"
     },
     {
       "id": "2026-12-09-movie-moneyball-scene",
