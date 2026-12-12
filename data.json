@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T22:16:49.596330+00:00",
+  "updated": "2026-12-12T22:24:17.100723+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2149,7 +2149,7 @@
       "file": "videos/2026-12-11-ai-5-insane-moments-that-turned-the-heist-upside-down.mp4",
       "date": "2026-12-11",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -2195,8 +2195,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/4zMpINpm9r0",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7718546223287880973"
     },
     {
       "id": "2026-12-11-movie-american-heist-scene",
