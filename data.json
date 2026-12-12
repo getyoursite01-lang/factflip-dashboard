@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:22:40.920100+00:00",
+  "updated": "2026-12-12T18:38:19.417607+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2267,7 +2267,7 @@
       "file": "videos/2026-12-12-ai-7-shocking-body-facts-you-ve-never-heard.mp4",
       "date": "2026-12-12",
       "duration": null,
-      "status": "ready",
+      "status": "skipped",
       "format": "",
       "qc": {
         "pass": true,
