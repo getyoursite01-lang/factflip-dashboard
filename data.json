@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:59:34.758192+00:00",
+  "updated": "2026-12-12T19:06:40.382884+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2043,7 +2043,7 @@
       "file": "videos/2026-12-10-movie-mean-girls-scene.mp4",
       "date": "2026-12-10",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -2084,8 +2084,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/re0fXHNgDbo",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7718495605412072717"
     },
     {
       "id": "2026-12-11-movie-life-scene",
