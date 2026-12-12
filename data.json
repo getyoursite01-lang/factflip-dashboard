@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:34:40.884046+00:00",
+  "updated": "2026-12-12T23:42:59.105072+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2095,7 +2095,7 @@
       "file": "videos/2026-12-11-movie-life-scene.mp4",
       "date": "2026-12-11",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -2138,8 +2138,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/g1aJ5mLeGi4",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7718566745472077070"
     },
     {
       "id": "2026-12-11-ai-5-insane-moments-that-turned-the-heist-upside-down",
