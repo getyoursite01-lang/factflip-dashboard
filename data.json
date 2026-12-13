@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:48:38.202109+00:00",
+  "updated": "2026-12-13T18:54:51.164227+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2206,7 +2206,7 @@
       "file": "videos/2026-12-11-movie-american-heist-scene.mp4",
       "date": "2026-12-11",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -2256,8 +2256,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/uezZHYUh7FM",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7718863683744550157"
     },
     {
       "id": "2026-12-12-ai-7-shocking-body-facts-you-ve-never-heard",
