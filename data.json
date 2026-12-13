@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T23:42:59.105072+00:00",
+  "updated": "2026-12-13T17:05:59.953480+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2415,6 +2415,64 @@
       },
       "film": "Sing 2",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-12-ai-7-insane-moments-when-a-train-became-a-death-trap",
+      "title": "7 Insane Moments When a Train Became a Death Trap",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-12-ai-7-insane-moments-when-a-train-became-a-death-trap.mp4",
+      "date": "2026-12-12",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "duration outside sweet spot: 71s",
+          "weak spoken hook score 48/100"
+        ],
+        "hard_fails": [],
+        "duration": 70.6,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 3559,
+          "duration": 70.6,
+          "audio_mean_db": -21.2,
+          "silences": [],
+          "frames": {
+            "frames": 71,
+            "blank_frames": 0,
+            "frozen_ratio": 0.014,
+            "motion_mean": 28.327,
+            "caption_band_activity": 35.594,
+            "sharpness_median": 1001.2,
+            "sharpness_hi_median": 400.3,
+            "sharpness_min": 138.0,
+            "hook_edge_touch": 0,
+            "phash": "f80000465bfffffe"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.22,
+          "caption_coverage": 0.99,
+          "hook_verdict": 48,
+          "hook_formula": "Unclassified"
+        },
+        "phash": "f80000465bfffffe",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 3
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
