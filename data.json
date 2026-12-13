@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:14:41.624316+00:00",
+  "updated": "2026-12-13T17:21:32.449322+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2431,7 +2431,7 @@
       "file": "videos/2026-12-12-ai-7-insane-moments-when-a-train-became-a-death-trap.mp4",
       "date": "2026-12-12",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -2478,8 +2478,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/A2raPd4ETzI",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7718839423382670606"
     },
     {
       "id": "2026-12-13-ai-7-insane-things-that-happen-if-the-sun-disappears-",
