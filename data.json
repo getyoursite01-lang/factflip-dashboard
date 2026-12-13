@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:10:19.488536+00:00",
+  "updated": "2026-12-13T22:17:15.656556+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2489,7 +2489,7 @@
       "file": "videos/2026-12-13-ai-7-insane-things-that-happen-if-the-sun-disappears-.mp4",
       "date": "2026-12-13",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -2536,8 +2536,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/pese5bZLkNc",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7718915684943580429"
     },
     {
       "id": "2026-12-13-movie-midway-scene",
@@ -2602,7 +2602,7 @@
       "file": "videos/2026-12-13-ai-7-insane-things-that-happen-when-gravity-vanishes-.mp4",
       "date": "2026-12-13",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
