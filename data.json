@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:05:59.953480+00:00",
+  "updated": "2026-12-13T17:14:41.624316+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2467,6 +2467,64 @@
           "hook_formula": "Unclassified"
         },
         "phash": "f80000465bfffffe",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 3
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-13-ai-7-insane-things-that-happen-if-the-sun-disappears-",
+      "title": "7 Insane Things That Happen If The Sun Disappears for 7 Days",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-13-ai-7-insane-things-that-happen-if-the-sun-disappears-.mp4",
+      "date": "2026-12-13",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "4 blank frames",
+          "weak spoken hook score 51/100"
+        ],
+        "hard_fails": [],
+        "duration": 42.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 5576,
+          "duration": 42.0,
+          "audio_mean_db": -24.3,
+          "silences": [],
+          "frames": {
+            "frames": 42,
+            "blank_frames": 4,
+            "frozen_ratio": 0.073,
+            "motion_mean": 35.169,
+            "caption_band_activity": 39.217,
+            "sharpness_median": 1435.4,
+            "sharpness_hi_median": 512.8,
+            "sharpness_min": 650.8,
+            "hook_edge_touch": 27,
+            "phash": "db796084a3203878"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 51,
+          "hook_formula": "The Superlative"
+        },
+        "phash": "db796084a3203878",
         "profanity_count": 0,
         "age_risk": false,
         "qc_version": 3
