@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:01:58.660991+00:00",
+  "updated": "2026-12-14T22:08:59.221962+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2810,6 +2810,63 @@
       },
       "film": "Anger Management",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-14-ai-5-insane-seconds-that-change-inception-forever",
+      "title": "5 Insane Seconds That Change Inception Forever ⚡️",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-14-ai-5-insane-seconds-that-change-inception-forever.mp4",
+      "date": "2026-12-14",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "weak spoken hook score 48/100"
+        ],
+        "hard_fails": [],
+        "duration": 42.9,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 4002,
+          "duration": 42.9,
+          "audio_mean_db": -21.1,
+          "silences": [],
+          "frames": {
+            "frames": 43,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 27.614,
+            "caption_band_activity": 34.032,
+            "sharpness_median": 1320.1,
+            "sharpness_hi_median": 248.2,
+            "sharpness_min": 111.0,
+            "hook_edge_touch": 12,
+            "phash": "00f0fefcbefcf8c0"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 48,
+          "hook_formula": "The Question"
+        },
+        "phash": "00f0fefcbefcf8c0",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 3
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
