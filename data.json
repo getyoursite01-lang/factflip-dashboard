@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:28:31.772664+00:00",
+  "updated": "2026-12-14T23:44:29.725191+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2874,6 +2874,59 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/nUXsSvtLi4w",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7719286562034421006"
+    },
+    {
+      "id": "2026-12-14-movie-elvis-scene",
+      "title": "5️⃣ Seconds of Pure Tension: Elvis (2022) – “Don’t Let Him Hurt My Baby”",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-14-movie-elvis-scene.mp4",
+      "date": "2026-12-14",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2583,
+          "duration": 48.0,
+          "audio_mean_db": -17.0,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 32.0,
+            "caption_band_activity": 49.579,
+            "sharpness_median": 771.5,
+            "sharpness_hi_median": 336.4,
+            "sharpness_min": 313.3,
+            "hook_edge_touch": 0,
+            "phash": "007f1f1f011e1c00"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "007f1f1f011e1c00",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 3
+      },
+      "film": "Elvis",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
