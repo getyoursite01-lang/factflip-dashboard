@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:12:43.544171+00:00",
+  "updated": "2026-12-14T17:17:41.297666+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2715,7 +2715,7 @@
       "file": "videos/2026-12-14-ai-5-shocking-truths-about-space-that-defy-everything.mp4",
       "date": "2026-12-14",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -2762,23 +2762,23 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/NIie78Tu9kE",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7719209638478089486"
     }
   ],
   "learnings": {
-    "updated": "2026-12-07",
+    "updated": "2026-12-14",
     "patterns": [
-      "Use a numbered list in the title (e.g., \"7 Shocking…\", \"5 Facts…\") with a high‑stakes adjective (shocking, insane, crazy, mind‑blowing).",
-      "Lead with a bold “what‑if” or “what happens if” premise that flips reality (e.g., \"What If Earth Stopped Spinning…\").",
-      "Combine a popular movie/TV reference with a specific tense moment (e.g., \"The List: 7 Scenes that made John Wick’s Lore Legendary\").",
-      "Add a quantifiable hook (\"X seconds\", \"X minutes\", \"X scenes\") to create urgency and a clear payoff.",
-      "Use the “The List” or “The ___ Facts” formula to promise a concise, binge‑able countdown.",
-      "Frame the video as a secret or hidden truth that the audience is missing (e.g., \"Facts That Will Make You Question Your Existence\").",
-      "Include a direct challenge or fear‑inducing phrase (\"Will Make Your Heart Race\", \"Will Haunt You\", \"Will Change How You See the World\").",
-      "Pair a scientific or speculative premise with striking visuals from movies or real footage to boost retention.",
-      "Keep the video under 5 minutes, with rapid cuts every 3‑5 seconds and a voice‑over that escalates tension.",
-      "End with a “wait for the last one” or “the biggest twist is coming” tease to boost watch‑time and re‑watchability."
+      "Use a numbered list in the title (e.g., \"7 Shocking…\", \"5 Insane…\") combined with a high‑stakes word (Shocking, Insane, Tense, Crazy) and a specific time or scenario (seconds, minutes, days).",
+      "Lead with a \"What If\" or \"How Would You React\" question that frames a short‑term extreme scenario (e.g., \"What If Earth Stopped Spinning for 5 Seconds?\").",
+      "Pair a popular movie title or franchise with a single tense moment (e.g., \"5 Seconds of Tension: Mario’s Power‑Loss Scene – The Super Mario Bros. Movie\").",
+      "Structure the video as a rapid‑fire countdown (1‑10 or 1‑5) with each item shown in <8 seconds, using on‑screen text to reinforce the count.",
+      "Include a \"hook formula\" tag in the title (The List, The Stack, The Comparison, The Clock) to signal a proven format to the algorithm.",
+      "Add an emoji or visual cue (⚡️, 🔥, ⏱) right after the number to increase click‑through on mobile feeds.",
+      "Highlight a surprising statistic or multiplier in the thumbnail (e.g., \"350x\" or \"3,000%\") to convey breakout potential.",
+      "Begin the video with a bold claim or myth‑busting statement that promises a twist at the end (e.g., \"Everyone thinks… but here's the truth\").",
+      "Use fast‑paced editing: jump cuts, sound‑effect stingers, and on‑screen captions every 2‑3 seconds to keep retention high.",
+      "End with a direct call‑to‑action that teases the next numbered list (e.g., \"Stay tuned for the #8 that will blow your mind!\")."
     ]
   },
   "memes_parked": true
