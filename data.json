@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T23:44:29.725191+00:00",
+  "updated": "2026-12-14T23:51:28.699178+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2547,7 +2547,7 @@
       "file": "videos/2026-12-13-movie-midway-scene.mp4",
       "date": "2026-12-13",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -2591,8 +2591,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/9ragd90C0f4",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7719311028747504910"
     },
     {
       "id": "2026-12-13-ai-7-insane-things-that-happen-when-gravity-vanishes-",
