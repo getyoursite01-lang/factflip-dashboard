@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:56:28.588246+00:00",
+  "updated": "2026-12-14T19:06:10.064559+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2764,6 +2764,59 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/NIie78Tu9kE",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7719209638478089486"
+    },
+    {
+      "id": "2026-12-14-movie-anger-management-scene",
+      "title": "5️⃣ Tense Seconds: Anger Management’s Plane Showdown – Watch the Threatening Calm!",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-14-movie-anger-management-scene.mp4",
+      "date": "2026-12-14",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1938,
+          "duration": 48.0,
+          "audio_mean_db": -24.3,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.043,
+            "motion_mean": 21.854,
+            "caption_band_activity": 30.188,
+            "sharpness_median": 1443.0,
+            "sharpness_hi_median": 560.0,
+            "sharpness_min": 805.6,
+            "hook_edge_touch": 66,
+            "phash": "00e0f7fffe7e7c00"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "00e0f7fffe7e7c00",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 3
+      },
+      "film": "Anger Management",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
