@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T23:49:21.850618+00:00",
+  "updated": "2026-12-14T17:05:37.241483+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2602,7 +2602,7 @@
       "file": "videos/2026-12-13-ai-7-insane-things-that-happen-when-gravity-vanishes-.mp4",
       "date": "2026-12-13",
       "duration": null,
-      "status": "published",
+      "status": "skipped",
       "format": "",
       "qc": {
         "pass": true,
