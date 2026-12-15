@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:28:30.385695+00:00",
+  "updated": "2026-12-15T23:47:14.186129+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3099,6 +3099,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/yT44g6wP_ec",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7719659234740210957"
+    },
+    {
+      "id": "2026-12-15-movie-jumanji-the-next-level-scene",
+      "title": "5 Seconds of Tension: Jumanji Next Level – The Fatal Bite Countdown ⚡️",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-15-movie-jumanji-the-next-level-scene.mp4",
+      "date": "2026-12-15",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1919,
+          "duration": 48.0,
+          "audio_mean_db": -21.4,
+          "silences": [
+            2.4
+          ],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.021,
+            "motion_mean": 19.861,
+            "caption_band_activity": 25.671,
+            "sharpness_median": 1524.8,
+            "sharpness_hi_median": 602.0,
+            "sharpness_min": 818.9,
+            "hook_edge_touch": 840,
+            "phash": "00ffc7ffc7000000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.22,
+          "caption_coverage": 1.0
+        },
+        "phash": "00ffc7ffc7000000",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 3
+      },
+      "film": "Jumanji: The Next Level",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
