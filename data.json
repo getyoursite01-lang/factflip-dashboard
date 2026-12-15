@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:26:05.147246+00:00",
+  "updated": "2026-12-15T17:32:02.912427+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2936,7 +2936,7 @@
       "file": "videos/2026-12-15-ai-7-insane-secrets-inside-germany-s-16-000-rebuilt-f.mp4",
       "date": "2026-12-15",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -2984,8 +2984,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/nJPqDiuVKsE",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7719584434978065677"
     }
   ],
   "learnings": {
