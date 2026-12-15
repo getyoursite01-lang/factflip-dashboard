@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:05:41.903313+00:00",
+  "updated": "2026-12-15T17:26:05.147246+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2920,6 +2920,65 @@
       },
       "film": "Elvis",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-15-ai-7-insane-secrets-inside-germany-s-16-000-rebuilt-f",
+      "title": "7 Insane Secrets Inside Germany’s 16,000 Rebuilt File Sacks 🔥",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-15-ai-7-insane-secrets-inside-germany-s-16-000-rebuilt-f.mp4",
+      "date": "2026-12-15",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 75,
+        "issues": [
+          "video bitrate low: 1424 kbps",
+          "weak spoken hook score 47/100",
+          "6 scenes use still photos, not video"
+        ],
+        "hard_fails": [],
+        "duration": 45.8,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1424,
+          "duration": 45.8,
+          "audio_mean_db": -24.2,
+          "silences": [],
+          "frames": {
+            "frames": 46,
+            "blank_frames": 1,
+            "frozen_ratio": 0.0,
+            "motion_mean": 16.828,
+            "caption_band_activity": 27.567,
+            "sharpness_median": 1235.7,
+            "sharpness_hi_median": 459.6,
+            "sharpness_min": 301.7,
+            "hook_edge_touch": 0,
+            "phash": "0fffffffffff1f00"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 47,
+          "hook_formula": "Unclassified"
+        },
+        "phash": "0fffffffffff1f00",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 3
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
