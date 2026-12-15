@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:32:02.912427+00:00",
+  "updated": "2026-12-15T18:38:28.385812+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -2660,7 +2660,7 @@
       "file": "videos/2026-12-13-movie-tulasi-scene.mp4",
       "date": "2026-12-13",
       "duration": null,
-      "status": "ready",
+      "status": "held_layout",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -2773,7 +2773,7 @@
       "file": "videos/2026-12-14-movie-anger-management-scene.mp4",
       "date": "2026-12-14",
       "duration": null,
-      "status": "ready",
+      "status": "held_layout",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -2883,7 +2883,7 @@
       "file": "videos/2026-12-14-movie-elvis-scene.mp4",
       "date": "2026-12-14",
       "duration": null,
-      "status": "ready",
+      "status": "held_layout",
       "format": "real movie scene",
       "qc": {
         "pass": true,
