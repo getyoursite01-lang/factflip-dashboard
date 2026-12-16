@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:29:02.282805+00:00",
+  "updated": "2026-12-16T23:49:16.030419+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3330,6 +3330,62 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/nxkvg7Jz_0s",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7720030511824899341"
+    },
+    {
+      "id": "2026-12-16-movie-django-unchained-scene",
+      "title": "5⚡️ Tense Moments: Django’s Showmanship Threat – Django Unchained",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-16-movie-django-unchained-scene.mp4",
+      "date": "2026-12-16",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "audio quiet: -37 dB mean",
+          "scene hook too long: 30 chars"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1520,
+          "duration": 48.0,
+          "audio_mean_db": -36.8,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.064,
+            "motion_mean": 12.352,
+            "caption_band_activity": 19.371,
+            "sharpness_median": 1330.6,
+            "sharpness_hi_median": 618.0,
+            "sharpness_min": 668.6,
+            "hook_edge_touch": 0,
+            "phash": "fff8f83000fe0000"
+          },
+          "profanity_count": 1,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "fff8f83000fe0000",
+        "profanity_count": 1,
+        "age_risk": false,
+        "qc_version": 4
+      },
+      "film": "Django Unchained",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
