@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:01:52.745335+00:00",
+  "updated": "2026-12-16T22:16:26.286498+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3270,6 +3270,66 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/pkxMEMFa3ws",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7719977886748249357"
+    },
+    {
+      "id": "2026-12-16-ai-5-mind-blowing-facts-about-the-2-000-year-old-comp",
+      "title": "5 Mind‑Blowing Facts About the 2,000‑Year‑Old Computer 🔥",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-16-ai-5-mind-blowing-facts-about-the-2-000-year-old-comp.mp4",
+      "date": "2026-12-16",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 70,
+        "issues": [
+          "video bitrate low: 1113 kbps",
+          "3 blank frames",
+          "hook too long: 11 words",
+          "weak spoken hook score 54/100"
+        ],
+        "hard_fails": [],
+        "duration": 45.6,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1114,
+          "duration": 45.6,
+          "audio_mean_db": -24.5,
+          "silences": [],
+          "frames": {
+            "frames": 46,
+            "blank_frames": 3,
+            "frozen_ratio": 0.044,
+            "motion_mean": 11.9,
+            "caption_band_activity": 19.522,
+            "sharpness_median": 811.6,
+            "sharpness_hi_median": 275.4,
+            "sharpness_min": 201.5,
+            "hook_edge_touch": 92,
+            "phash": "00007fff7f1f0000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 0.99,
+          "hook_verdict": 54,
+          "hook_formula": "The Insider"
+        },
+        "phash": "00007fff7f1f0000",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 4
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
