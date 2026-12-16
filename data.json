@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:06:09.270278+00:00",
+  "updated": "2026-12-16T17:21:12.529463+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3154,6 +3154,63 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/ppcvvtopW7k",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7719682994247699742"
+    },
+    {
+      "id": "2026-12-16-ai-6-insane-secrets-inside-the-voynich-manuscript",
+      "title": "6 Insane Secrets Inside the Voynich Manuscript 📜⚡️",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-16-ai-6-insane-secrets-inside-the-voynich-manuscript.mp4",
+      "date": "2026-12-16",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "weak spoken hook score 48/100"
+        ],
+        "hard_fails": [],
+        "duration": 55.1,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1760,
+          "duration": 55.1,
+          "audio_mean_db": -24.3,
+          "silences": [],
+          "frames": {
+            "frames": 55,
+            "blank_frames": 0,
+            "frozen_ratio": 0.019,
+            "motion_mean": 11.444,
+            "caption_band_activity": 19.623,
+            "sharpness_median": 1372.1,
+            "sharpness_hi_median": 456.2,
+            "sharpness_min": 217.9,
+            "hook_edge_touch": 93,
+            "phash": "efa7010d0d3f0101"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 48,
+          "hook_formula": "The Impossible Claim"
+        },
+        "phash": "efa7010d0d3f0101",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 4
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
