@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:16:26.286498+00:00",
+  "updated": "2026-12-16T22:23:09.198482+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3279,7 +3279,7 @@
       "file": "videos/2026-12-16-ai-5-mind-blowing-facts-about-the-2-000-year-old-comp.mp4",
       "date": "2026-12-16",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -3328,8 +3328,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/nxkvg7Jz_0s",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7720030511824899341"
     }
   ],
   "learnings": {
