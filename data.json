@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:38:28.205034+00:00",
+  "updated": "2026-12-16T18:51:30.742972+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3211,6 +3211,65 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/8qKqETULXnw",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7719954480409660685"
+    },
+    {
+      "id": "2026-12-16-movie-the-day-of-the-jackal-scene",
+      "title": "5 Seconds of Tension: The Jackal’s Deadly Whisper ⚡️",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-16-movie-the-day-of-the-jackal-scene.mp4",
+      "date": "2026-12-16",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "audio quiet: -37 dB mean"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1926,
+          "duration": 48.0,
+          "audio_mean_db": -36.7,
+          "silences": [
+            3.0,
+            2.6,
+            5.2
+          ],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 14.26,
+            "caption_band_activity": 19.834,
+            "sharpness_median": 1658.8,
+            "sharpness_hi_median": 644.0,
+            "sharpness_min": 699.4,
+            "hook_edge_touch": 0,
+            "phash": "00a8ff7e167fe038"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.22,
+          "caption_coverage": 0.97
+        },
+        "phash": "00a8ff7e167fe038",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 4
+      },
+      "film": "The Day of the Jackal",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
