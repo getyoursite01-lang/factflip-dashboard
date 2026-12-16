@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:51:30.742972+00:00",
+  "updated": "2026-12-16T18:59:04.624497+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3220,7 +3220,7 @@
       "file": "videos/2026-12-16-movie-the-day-of-the-jackal-scene.mp4",
       "date": "2026-12-16",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -3268,8 +3268,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/pkxMEMFa3ws",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7719977886748249357"
     }
   ],
   "learnings": {
