@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:21:12.529463+00:00",
+  "updated": "2026-12-16T17:28:34.672362+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3163,7 +3163,7 @@
       "file": "videos/2026-12-16-ai-6-insane-secrets-inside-the-voynich-manuscript.mp4",
       "date": "2026-12-16",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -3209,8 +3209,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/8qKqETULXnw",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7719954480409660685"
     }
   ],
   "learnings": {
