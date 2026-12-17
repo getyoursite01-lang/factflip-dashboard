@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:28:39.047925+00:00",
+  "updated": "2026-12-17T23:43:27.321481+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3605,6 +3605,59 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-17-movie-the-breakfast-club-scene",
+      "title": "5 ⚡️ Tense Seconds: The Breakfast Club Lunch Threat",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-17-movie-the-breakfast-club-scene.mp4",
+      "date": "2026-12-17",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1548,
+          "duration": 48.0,
+          "audio_mean_db": -21.4,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.021,
+            "motion_mean": 10.575,
+            "caption_band_activity": 16.655,
+            "sharpness_median": 1771.9,
+            "sharpness_hi_median": 841.9,
+            "sharpness_min": 1253.8,
+            "hook_edge_touch": 0,
+            "phash": "fffefc3b8138181f"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.18,
+          "caption_coverage": 1.0
+        },
+        "phash": "fffefc3b8138181f",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "The Breakfast Club",
+      "style": "tense_dialogue",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
