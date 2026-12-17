@@ -13,11 +13,5 @@
       "at": "2026-12-04T11:16:19.271Z"
     }
   },
-  "requests": [
-    {
-      "type": "new_video",
-      "channel": "ai_videos",
-      "at": "2026-12-17T16:02:55.778Z"
-    }
-  ]
+  "requests": []
 }
