@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T17:05:49.764412+00:00",
+  "updated": "2026-12-17T17:34:07.361540+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3386,6 +3386,118 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/zSNYkRpO1yw",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7720054737114107150"
+    },
+    {
+      "id": "2026-12-17-ai-5-hidden-facts-about-the-1943-weather-ship-logs-th",
+      "title": "5 Hidden Facts About the 1943 Weather‑Ship Logs That Will Shock You 🔥",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-17-ai-5-hidden-facts-about-the-1943-weather-ship-logs-th.mp4",
+      "date": "2026-12-17",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 52.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1686,
+          "duration": 52.0,
+          "audio_mean_db": -17.3,
+          "silences": [],
+          "frames": {
+            "frames": 52,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 10.307,
+            "caption_band_activity": 18.834,
+            "sharpness_median": 1141.1,
+            "sharpness_hi_median": 399.2,
+            "sharpness_min": 297.3,
+            "hook_edge_touch": 0,
+            "phash": "1c3c3d1b1118001c"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 70,
+          "hook_formula": "The Question"
+        },
+        "phash": "1c3c3d1b1118001c",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-17-ai-7-days-that-revealed-a-lost-moon-rock",
+      "title": "7 Days That Revealed a Lost Moon Rock 🌕⚡️",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-17-ai-7-days-that-revealed-a-lost-moon-rock.mp4",
+      "date": "2026-12-17",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "weak spoken hook score 54/100"
+        ],
+        "hard_fails": [],
+        "duration": 45.1,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1639,
+          "duration": 45.1,
+          "audio_mean_db": -17.4,
+          "silences": [],
+          "frames": {
+            "frames": 45,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 13.323,
+            "caption_band_activity": 21.074,
+            "sharpness_median": 1258.0,
+            "sharpness_hi_median": 506.2,
+            "sharpness_min": 629.9,
+            "hook_edge_touch": 195,
+            "phash": "ffc7810101010971"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 54,
+          "hook_formula": "The Question"
+        },
+        "phash": "ffc7810101010971",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
