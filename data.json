@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:43:27.321481+00:00",
+  "updated": "2026-12-17T23:55:35.579361+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3621,7 +3621,7 @@
       "file": "videos/2026-12-17-movie-the-breakfast-club-scene.mp4",
       "date": "2026-12-17",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -3663,8 +3663,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/BXGL3o-83co",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7720425389838830862"
     }
   ],
   "learnings": {
