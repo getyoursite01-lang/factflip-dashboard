@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:02:00.075995+00:00",
+  "updated": "2026-12-18T22:16:28.764000+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3779,6 +3779,63 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/Q370rqvdZ2c",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7720719780797320462"
+    },
+    {
+      "id": "2026-12-18-ai-7-secrets-inside-30-000-pandemic-letters-that-stil",
+      "title": "7️⃣ Secrets Inside 30,000 Pandemic Letters That Still Shock Today ⚡️",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-18-ai-7-secrets-inside-30-000-pandemic-letters-that-stil.mp4",
+      "date": "2026-12-18",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "video bitrate low: 1319 kbps"
+        ],
+        "hard_fails": [],
+        "duration": 45.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1320,
+          "duration": 45.0,
+          "audio_mean_db": -17.1,
+          "silences": [],
+          "frames": {
+            "frames": 45,
+            "blank_frames": 0,
+            "frozen_ratio": 0.023,
+            "motion_mean": 14.285,
+            "caption_band_activity": 21.928,
+            "sharpness_median": 1497.9,
+            "sharpness_hi_median": 458.0,
+            "sharpness_min": 511.9,
+            "hook_edge_touch": 0,
+            "phash": "f6fef8201b3f32c0"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 65,
+          "hook_formula": "The Statistic"
+        },
+        "phash": "f6fef8201b3f32c0",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
