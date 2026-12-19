@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:57:43.619347+00:00",
+  "updated": "2026-12-19T17:05:49.243105+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -57,6 +57,11 @@
         "real movie scene (original English audio, word-by-word captions synced to speech, film title bar)"
       ],
       "videos_per_day": 1,
+      "publish_platforms": [
+        "youtube",
+        "tiktok"
+      ],
+      "publish_platforms_note": "Switch added 2026-12-19 after TikTok deleted The Bad Guys scene on a rightsholder complaint (2026-12-18). Removing tiktok here makes publish-plan clear SceneFlip for YouTube only; items published while TikTok is off are not backfilled to TikTok later. Awaiting Dan's decision; both platforms still on.",
       "note": "SceneFlip live since 2026-12-03 evening: YouTube @SceneFlip.s (golubevdot@gmail.com) branded and verified; TikTok on the same Google. Fully autonomous: program chooses films/styles, QC-checks, publish-plan decides per platform (youtube/tiktok separately, duplicate guards on both), scheduled runs upload cleared videos in the channel's own browser profile.",
       "autonomy": {
         "film_choice": "program chooses itself: films discovered from viral scene content + built-in list, ranked by viral heat, no repeats, automatic fallback to the next film when a download fails",
