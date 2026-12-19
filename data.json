@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:21:27.345361+00:00",
+  "updated": "2026-12-19T17:28:20.757704+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -3793,7 +3793,7 @@
       "file": "videos/2026-12-18-ai-7-secrets-inside-30-000-pandemic-letters-that-stil.mp4",
       "date": "2026-12-18",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -3839,8 +3839,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/G6T1PS4c7_w",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7721067613610134798"
     },
     {
       "id": "2026-12-18-movie-top-gun-maverick-scene",
