@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:38:42.828964+00:00",
+  "updated": "2026-12-20T18:42:44.296619+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4164,6 +4164,61 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-20-movie-wonder-woman-1984-scene",
+      "title": "5️⃣ Heart‑Breaking Seconds: Wonder Woman 1984’s Final Goodbye ⚡️",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-20-movie-wonder-woman-1984-scene.mp4",
+      "date": "2026-12-20",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "scene hook too long: 33 chars"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2208,
+          "duration": 48.0,
+          "audio_mean_db": -16.9,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 18.534,
+            "caption_band_activity": 20.261,
+            "sharpness_median": 1265.4,
+            "sharpness_hi_median": 525.3,
+            "sharpness_min": 860.5,
+            "hook_edge_touch": 0,
+            "phash": "00001ccbdf7f7f00"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.24,
+          "caption_coverage": 0.97
+        },
+        "phash": "00001ccbdf7f7f00",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Wonder Woman 1984",
+      "style": "emotional_hit",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
