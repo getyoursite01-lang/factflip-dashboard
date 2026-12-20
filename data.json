@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:06:29.758446+00:00",
+  "updated": "2026-12-20T17:19:48.598483+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4114,6 +4114,63 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/2sXst5Nm1Ms",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7721169099086122254"
+    },
+    {
+      "id": "2026-12-20-ai-5-mind-blowing-secrets-inside-the-voyager-golden-r",
+      "title": "5 Mind‑Blowing Secrets Inside the Voyager Golden Record 🚀",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-20-ai-5-mind-blowing-secrets-inside-the-voyager-golden-r.mp4",
+      "date": "2026-12-20",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "frame similar to earlier video (phash dist 6): 7 Hidden Sounds That Will Change How You"
+        ],
+        "hard_fails": [],
+        "duration": 53.6,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1683,
+          "duration": 53.6,
+          "audio_mean_db": -17.3,
+          "silences": [],
+          "frames": {
+            "frames": 54,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 8.827,
+            "caption_band_activity": 16.972,
+            "sharpness_median": 1091.1,
+            "sharpness_hi_median": 381.5,
+            "sharpness_min": 445.3,
+            "hook_edge_touch": 0,
+            "phash": "ff3e3c1e0c1c3000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 55,
+          "hook_formula": "The Question"
+        },
+        "phash": "ff3e3c1e0c1c3000",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
