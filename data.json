@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:27:49.725939+00:00",
+  "updated": "2026-12-20T22:33:13.216032+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4123,7 +4123,7 @@
       "file": "videos/2026-12-20-ai-5-mind-blowing-secrets-inside-the-voyager-golden-r.mp4",
       "date": "2026-12-20",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -4169,8 +4169,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/_TloajtMZ7Q",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7721517403548568846"
     },
     {
       "id": "2026-12-20-movie-wonder-woman-1984-scene",
