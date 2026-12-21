@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:29:52.981118+00:00",
+  "updated": "2026-12-21T23:41:17.754989+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4500,6 +4500,61 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-21-movie-my-cousin-vinny-scene",
+      "title": "5 Heart‑Rending Moments in My Cousin Vinny That Will Shock You",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-21-movie-my-cousin-vinny-scene.mp4",
+      "date": "2026-12-21",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "scene hook too long: 29 chars"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1663,
+          "duration": 48.0,
+          "audio_mean_db": -21.7,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.106,
+            "motion_mean": 15.829,
+            "caption_band_activity": 17.452,
+            "sharpness_median": 1155.5,
+            "sharpness_hi_median": 494.2,
+            "sharpness_min": 789.4,
+            "hook_edge_touch": 391,
+            "phash": "ffef4f7f01340080"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.06,
+          "caption_coverage": 1.0
+        },
+        "phash": "ffef4f7f01340080",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "My Cousin Vinny",
+      "style": "emotional_hit",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
