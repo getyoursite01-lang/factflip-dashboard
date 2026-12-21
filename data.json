@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:31:02.358603+00:00",
+  "updated": "2026-12-21T18:38:40.341315+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4348,7 +4348,7 @@
       "file": "videos/2026-12-21-ai-5-insane-secrets-inside-the-lost-bikini-atoll-test.mp4",
       "date": "2026-12-21",
       "duration": null,
-      "status": "ready",
+      "status": "held_truth",
       "format": "",
       "qc": {
         "pass": true,
