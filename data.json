@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:06:05.526511+00:00",
+  "updated": "2026-12-21T17:22:16.856818+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4339,21 +4339,78 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/m3Uyc4TaAiw",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7721539299384085773"
+    },
+    {
+      "id": "2026-12-21-ai-5-insane-secrets-inside-the-lost-bikini-atoll-test",
+      "title": "5 Insane Secrets Inside the Lost Bikini Atoll Test Footage 📽️⚡️",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-21-ai-5-insane-secrets-inside-the-lost-bikini-atoll-test.mp4",
+      "date": "2026-12-21",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "video bitrate low: 1160 kbps"
+        ],
+        "hard_fails": [],
+        "duration": 53.4,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1161,
+          "duration": 53.4,
+          "audio_mean_db": -17.2,
+          "silences": [],
+          "frames": {
+            "frames": 53,
+            "blank_frames": 0,
+            "frozen_ratio": 0.019,
+            "motion_mean": 13.036,
+            "caption_band_activity": 18.829,
+            "sharpness_median": 811.4,
+            "sharpness_hi_median": 233.2,
+            "sharpness_min": 102.1,
+            "hook_edge_touch": 0,
+            "phash": "fe8703033f2b3f3b"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.24,
+          "caption_coverage": 0.99,
+          "hook_verdict": 61,
+          "hook_formula": "The Question"
+        },
+        "phash": "fe8703033f2b3f3b",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
-    "updated": "2026-12-14",
+    "updated": "2026-12-21",
     "patterns": [
-      "Use a numbered list in the title (e.g., \"7 Shocking…\", \"5 Insane…\") combined with a high‑stakes word (Shocking, Insane, Tense, Crazy) and a specific time or scenario (seconds, minutes, days).",
-      "Lead with a \"What If\" or \"How Would You React\" question that frames a short‑term extreme scenario (e.g., \"What If Earth Stopped Spinning for 5 Seconds?\").",
-      "Pair a popular movie title or franchise with a single tense moment (e.g., \"5 Seconds of Tension: Mario’s Power‑Loss Scene – The Super Mario Bros. Movie\").",
-      "Structure the video as a rapid‑fire countdown (1‑10 or 1‑5) with each item shown in <8 seconds, using on‑screen text to reinforce the count.",
-      "Include a \"hook formula\" tag in the title (The List, The Stack, The Comparison, The Clock) to signal a proven format to the algorithm.",
-      "Add an emoji or visual cue (⚡️, 🔥, ⏱) right after the number to increase click‑through on mobile feeds.",
-      "Highlight a surprising statistic or multiplier in the thumbnail (e.g., \"350x\" or \"3,000%\") to convey breakout potential.",
-      "Begin the video with a bold claim or myth‑busting statement that promises a twist at the end (e.g., \"Everyone thinks… but here's the truth\").",
-      "Use fast‑paced editing: jump cuts, sound‑effect stingers, and on‑screen captions every 2‑3 seconds to keep retention high.",
-      "End with a direct call‑to‑action that teases the next numbered list (e.g., \"Stay tuned for the #8 that will blow your mind!\")."
+      "Use a numbered list title with 5‑10 items and a high‑impact adjective (e.g., \"7 Shocking Facts…\", \"10 Crazy Secrets…\").",
+      "Lead with a \"What If\" or \"What Happens When\" scenario that flips a familiar concept (e.g., \"What If Earth Stopped Spinning…\").",
+      "Combine a popular movie/TV franchise with a tension keyword (\"Tense Moments\", \"Deadly Scene\") and a specific count (e.g., \"5 Tense Moments in Greyhound\").",
+      "Pair a hook formula \"The List\" with a curiosity‑driven promise (\"Facts That Will Make You Question Your Existence\").",
+      "Use a comparison or contrast structure (\"X vs Y\", \"Best vs Worst\") to create a quick mental duel for the viewer.",
+      "Add a time‑pressure phrase (\"Seconds\", \"Minutes\") to imply urgency and fast pacing (e.g., \"5 Seconds of Tension\").",
+      "Include a strong emotional trigger word (Shocking, Insane, Mind‑Blowing, Crazy) right after the number.",
+      "Mention a well‑known brand or title early in the title to capture algorithmic relevance (Avengers, Jumanji, The Big Short).",
+      "Structure the video as a fast‑cut countdown with a visual tally on screen for each point.",
+      "Start the script with a bold, unexpected statement that contradicts common knowledge, then promise to prove it."
     ]
   },
   "memes_parked": true
