@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:03:43.488117+00:00",
+  "updated": "2026-12-21T19:11:07.299812+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4405,7 +4405,7 @@
       "file": "videos/2026-12-21-movie-the-dark-knight-scene.mp4",
       "date": "2026-12-21",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -4447,8 +4447,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://www.youtube.com/shorts/mLURbeGFlQg",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7721836514027654413"
     }
   ],
   "learnings": {
