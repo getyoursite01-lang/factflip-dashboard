@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:28:45.552347+00:00",
+  "updated": "2026-12-22T23:33:21.779389+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4729,6 +4729,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/aeGpSmyD00o",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7722257775862074638"
+    },
+    {
+      "id": "2026-12-22-movie-the-shawshank-redemption-scene",
+      "title": "5 Tense Moments in The Shawshank Redemption – Freedom’s Dark Edge",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-22-movie-the-shawshank-redemption-scene.mp4",
+      "date": "2026-12-22",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "film title bar text too long"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2290,
+          "duration": 48.0,
+          "audio_mean_db": -20.6,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 24.559,
+            "caption_band_activity": 32.128,
+            "sharpness_median": 1620.7,
+            "sharpness_hi_median": 542.6,
+            "sharpness_min": 878.0,
+            "hook_edge_touch": 234,
+            "phash": "0007040878ffffe0"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.34,
+          "caption_coverage": 1.0
+        },
+        "phash": "0007040878ffffe0",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "The Shawshank Redemption",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
