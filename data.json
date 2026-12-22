@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:18:06.424802+00:00",
+  "updated": "2026-12-22T17:25:51.057014+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4571,7 +4571,7 @@
       "file": "videos/2026-12-22-ai-5-shocking-facts-about-the-world-s-largest-desert.mp4",
       "date": "2026-12-22",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -4615,8 +4615,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/liZQiAVcXtg",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7722180325996104974"
     }
   ],
   "learnings": {
