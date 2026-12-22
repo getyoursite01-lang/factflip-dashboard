@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:18:48.395287+00:00",
+  "updated": "2026-12-22T22:26:16.493242+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4681,7 +4681,7 @@
       "file": "videos/2026-12-22-ai-3-abandoned-wwii-weather-stations-you-never-knew-e.mp4",
       "date": "2026-12-22",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -4727,8 +4727,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/aeGpSmyD00o",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7722257775862074638"
     }
   ],
   "learnings": {
