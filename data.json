@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T18:38:39.097506+00:00",
+  "updated": "2026-12-22T18:45:09.203698+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4617,6 +4617,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/liZQiAVcXtg",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7722180325996104974"
+    },
+    {
+      "id": "2026-12-22-movie-seventh-son-scene",
+      "title": "5 Tense Moments in Seventh Son: The Threatening Dialogue You Missed",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-22-movie-seventh-son-scene.mp4",
+      "date": "2026-12-22",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "scene hook too long: 29 chars"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2007,
+          "duration": 48.0,
+          "audio_mean_db": -20.5,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.021,
+            "motion_mean": 10.764,
+            "caption_band_activity": 10.194,
+            "sharpness_median": 902.1,
+            "sharpness_hi_median": 498.8,
+            "sharpness_min": 539.5,
+            "hook_edge_touch": 36,
+            "phash": "7ef8f87f87001800"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0
+        },
+        "phash": "7ef8f87f87001800",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Seventh Son",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
