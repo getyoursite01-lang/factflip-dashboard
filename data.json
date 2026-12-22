@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:05:57.361065+00:00",
+  "updated": "2026-12-22T17:18:06.424802+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4562,6 +4562,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/xwuCH_lIm-0",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7721907735914155278"
+    },
+    {
+      "id": "2026-12-22-ai-5-shocking-facts-about-the-world-s-largest-desert",
+      "title": "5 Shocking Facts About the World's Largest Desert",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-22-ai-5-shocking-facts-about-the-world-s-largest-desert.mp4",
+      "date": "2026-12-22",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 43.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1838,
+          "duration": 43.0,
+          "audio_mean_db": -17.3,
+          "silences": [],
+          "frames": {
+            "frames": 43,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 11.973,
+            "caption_band_activity": 18.166,
+            "sharpness_median": 1142.1,
+            "sharpness_hi_median": 403.7,
+            "sharpness_min": 376.1,
+            "hook_edge_touch": 190,
+            "phash": "ff8701ff000e0000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 55,
+          "hook_formula": "The Question"
+        },
+        "phash": "ff8701ff000e0000",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
