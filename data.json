@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:28:56.793517+00:00",
+  "updated": "2026-12-23T23:53:00.794252+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4953,6 +4953,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/nHYwv1dZQ08",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7722628077674630414"
+    },
+    {
+      "id": "2026-12-23-movie-the-incredibles-2-scene",
+      "title": "5 Tense Moments in The Incredibles 2 That Will Shock You",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-23-movie-the-incredibles-2-scene.mp4",
+      "date": "2026-12-23",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "caption sync drift 0.6s"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 3428,
+          "duration": 48.0,
+          "audio_mean_db": -19.3,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 1,
+            "frozen_ratio": 0.0,
+            "motion_mean": 33.757,
+            "caption_band_activity": 43.501,
+            "sharpness_median": 1462.5,
+            "sharpness_hi_median": 546.0,
+            "sharpness_min": 745.1,
+            "hook_edge_touch": 0,
+            "phash": "7f043818187e0800"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.62,
+          "caption_coverage": 0.94
+        },
+        "phash": "7f043818187e0800",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "The Incredibles 2",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
