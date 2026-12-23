@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:02:12.582448+00:00",
+  "updated": "2026-12-23T22:16:26.475846+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4898,6 +4898,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/CBPOeJ3ihIU",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7722578722712341773"
+    },
+    {
+      "id": "2026-12-23-ai-why-you-ve-never-seen-1-000-hidden-manhattan-proje",
+      "title": "Why You’ve Never Seen 1,000 Hidden Manhattan Project Photos",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-23-ai-why-you-ve-never-seen-1-000-hidden-manhattan-proje.mp4",
+      "date": "2026-12-23",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 57.5,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1615,
+          "duration": 57.5,
+          "audio_mean_db": -17.2,
+          "silences": [],
+          "frames": {
+            "frames": 57,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 12.902,
+            "caption_band_activity": 17.945,
+            "sharpness_median": 1006.8,
+            "sharpness_hi_median": 298.2,
+            "sharpness_min": 243.3,
+            "hook_edge_touch": 22,
+            "phash": "fffff1fe0c00c0c0"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.38,
+          "caption_coverage": 1.0,
+          "hook_verdict": 79,
+          "hook_formula": "The Question"
+        },
+        "phash": "fffff1fe0c00c0c0",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
