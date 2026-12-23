@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:38:45.500731+00:00",
+  "updated": "2026-12-23T19:04:11.124996+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4843,6 +4843,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/L9fvNHy8f3c",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7722554169009409294"
+    },
+    {
+      "id": "2026-12-23-movie-rrr-scene",
+      "title": "5 Tense Moments in RRR: When 'Too Cool' Turns Deadly",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-23-movie-rrr-scene.mp4",
+      "date": "2026-12-23",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "caption sync drift 1.0s"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 5408,
+          "duration": 48.0,
+          "audio_mean_db": -18.1,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 35.658,
+            "caption_band_activity": 33.837,
+            "sharpness_median": 1449.0,
+            "sharpness_hi_median": 559.4,
+            "sharpness_min": 443.0,
+            "hook_edge_touch": 0,
+            "phash": "c1ff103737f3f100"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.98,
+          "caption_coverage": 0.76
+        },
+        "phash": "c1ff103737f3f100",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "RRR",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
