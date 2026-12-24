@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:53:00.794252+00:00",
+  "updated": "2026-12-24T00:00:52.306971+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -4962,7 +4962,7 @@
       "file": "videos/2026-12-23-movie-the-incredibles-2-scene.mp4",
       "date": "2026-12-23",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene",
       "qc": {
         "pass": true,
@@ -5006,8 +5006,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/tuqkHC9Bb0M",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7722653218269842702"
     }
   ],
   "learnings": {
