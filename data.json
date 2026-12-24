@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:38:46.666158+00:00",
+  "updated": "2026-12-24T18:43:02.503277+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5129,6 +5129,59 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/7MeDg2e3q_U",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7722924709486021902"
+    },
+    {
+      "id": "2026-12-24-movie-13-hours-the-secret-soldiers-of-benghazi-part-2-sc",
+      "title": "13 Hours Part 2: Race to the Gate as the Tech Threatens",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-24-movie-13-hours-the-secret-soldiers-of-benghazi-part-2-sc.mp4",
+      "date": "2026-12-24",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 2/3",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 3267,
+          "duration": 48.0,
+          "audio_mean_db": -17.9,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 1,
+            "frozen_ratio": 0.0,
+            "motion_mean": 40.07,
+            "caption_band_activity": 46.4,
+            "sharpness_median": 845.7,
+            "sharpness_hi_median": 366.0,
+            "sharpness_min": 419.4,
+            "hook_edge_touch": 0,
+            "phash": "0003030f0f0f3f00"
+          },
+          "profanity_count": 1,
+          "sync_drift_s": 0.16,
+          "caption_coverage": 1.0
+        },
+        "phash": "0003030f0f0f3f00",
+        "profanity_count": 1,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "13 Hours: The Secret Soldiers of Benghazi",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
