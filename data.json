@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:02:14.618995+00:00",
+  "updated": "2026-12-24T22:15:45.657536+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5175,6 +5175,63 @@
       },
       "film": "13 Hours: The Secret Soldiers of Benghazi",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-24-ai-7-mind-bending-moments-in-tenet-that-will-blow-you",
+      "title": "7 Mind‑Bending Moments in Tenet That Will Blow Your Brain",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-24-ai-7-mind-bending-moments-in-tenet-that-will-blow-you.mp4",
+      "date": "2026-12-24",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "video bitrate low: 1252 kbps"
+        ],
+        "hard_fails": [],
+        "duration": 56.8,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1252,
+          "duration": 56.8,
+          "audio_mean_db": -15.7,
+          "silences": [],
+          "frames": {
+            "frames": 57,
+            "blank_frames": 0,
+            "frozen_ratio": 0.107,
+            "motion_mean": 10.146,
+            "caption_band_activity": 19.338,
+            "sharpness_median": 1051.3,
+            "sharpness_hi_median": 422.5,
+            "sharpness_min": 274.8,
+            "hook_edge_touch": 0,
+            "phash": "00007e7e7e767e7e"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 70,
+          "hook_formula": "The Insider"
+        },
+        "phash": "00007e7e7e767e7e",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
