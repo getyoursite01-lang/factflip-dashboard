@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:15:45.657536+00:00",
+  "updated": "2026-12-24T22:22:49.575173+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5191,7 +5191,7 @@
       "file": "videos/2026-12-24-ai-7-mind-bending-moments-in-tenet-that-will-blow-you.mp4",
       "date": "2026-12-24",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -5237,8 +5237,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/c5Bv02TWb4M",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7722999029734362381"
     }
   ],
   "learnings": {
