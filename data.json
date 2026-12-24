@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T00:00:52.306971+00:00",
+  "updated": "2026-12-24T17:06:11.063672+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -54,7 +54,7 @@
       "status": "live",
       "connected": true,
       "formats": [
-        "real movie scene (original English audio, word-by-word captions synced to speech, film title bar)"
+        "real movie scene series: one film at a time, 2-4 connected parts (aim 3) in plot order, Part N titles, original English audio, word-by-word captions, small film/Part title bar"
       ],
       "videos_per_day": 1,
       "publish_platforms": [
@@ -64,7 +64,7 @@
       "publish_platforms_note": "Switch added 2026-12-19 after TikTok deleted The Bad Guys scene on a rightsholder complaint (2026-12-18). Removing tiktok here makes publish-plan clear SceneFlip for YouTube only; items published while TikTok is off are not backfilled to TikTok later. Awaiting Dan's decision; both platforms still on.",
       "note": "SceneFlip live since 2026-12-03 evening: YouTube @SceneFlip.s (golubevdot@gmail.com) branded and verified; TikTok on the same Google. Fully autonomous: program chooses films/styles, QC-checks, publish-plan decides per platform (youtube/tiktok separately, duplicate guards on both), scheduled runs upload cleared videos in the channel's own browser profile.",
       "autonomy": {
-        "film_choice": "program chooses itself: films discovered from viral scene content + built-in list, ranked by viral heat, no repeats, automatic fallback to the next film when a download fails",
+        "film_choice": "program chooses itself: one film at a time for a 2-4 part series (viral heat + discovered films, no repeats), parts continue across runs via series_state.json, automatic fallback to the next film when a download/segment fails",
         "style_choice": "program classifies each scene from its real dialogue (action clash / tense dialogue / emotional hit / power move / twist reveal) and picks hook, title angle, caption chunking and accent colour itself",
         "posting": "full auto: publish-plan clears QC-passed videos and the scheduled run uploads them itself; starts as soon as the SceneFlip accounts are connected"
       },
@@ -88,6 +88,13 @@
         "bio": "Movie moments that flip the story. New video daily.",
         "connected": true,
         "note": "Profile set up 2026-12-03: bio exact, SceneFlip logo photo applied. Username @scenflip misspelled; TikTok blocked username changes for the new account (tried sceneflip, sceneflip.s, sceneflipdaily - all rejected; retry scheduled 2027-01-02). Display name locked until 2026-12-10 (7-day nickname rule; fix scheduled)."
+      },
+      "series": {
+        "parts_per_film": 3,
+        "min_parts": 2,
+        "max_parts": 4,
+        "state_file": "series_state.json",
+        "note": "Dan 2026-12-23: serialized SceneFlip - one film (or film series) cut into 2-4 short parts published in plot order across consecutive runs, Part 1/2/3 clearly marked, then the next film. On-screen labels small, not huge."
       }
     }
   },
@@ -5008,6 +5015,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/tuqkHC9Bb0M",
       "tiktok_url": "https://www.tiktok.com/@scenflip/video/7722653218269842702"
+    },
+    {
+      "id": "2026-12-24-movie-13-hours-the-secret-soldiers-of-benghazi-part-1-sc",
+      "title": "13 Hours Part 1: Tense Standoff Over",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-24-movie-13-hours-the-secret-soldiers-of-benghazi-part-1-sc.mp4",
+      "date": "2026-12-24",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 1/3",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "frame similar to earlier video (phash dist 5): 5 ⚡️ Shocking Immigrant Scam Reveal in T"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2711,
+          "duration": 48.0,
+          "audio_mean_db": -19.9,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 1,
+            "frozen_ratio": 0.0,
+            "motion_mean": 25.175,
+            "caption_band_activity": 31.339,
+            "sharpness_median": 971.4,
+            "sharpness_hi_median": 404.6,
+            "sharpness_min": 372.5,
+            "hook_edge_touch": 0,
+            "phash": "00ffffff00000000"
+          },
+          "profanity_count": 1,
+          "sync_drift_s": 0.02,
+          "caption_coverage": 1.0
+        },
+        "phash": "00ffffff00000000",
+        "profanity_count": 1,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "13 Hours: The Secret Soldiers of Benghazi",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
