@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:06:11.063672+00:00",
+  "updated": "2026-12-24T17:26:36.129730+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5063,6 +5063,65 @@
       },
       "film": "13 Hours: The Secret Soldiers of Benghazi",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-24-ai-7-unseen-traps-in-the-prestige-that-will-blow-your",
+      "title": "7 Unseen Traps in The Prestige That Will Blow Your Mind",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-24-ai-7-unseen-traps-in-the-prestige-that-will-blow-your.mp4",
+      "date": "2026-12-24",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 80,
+        "issues": [
+          "video bitrate low: 1111 kbps",
+          "hook too long: 13 words",
+          "weak spoken hook score 35/100"
+        ],
+        "hard_fails": [],
+        "duration": 59.2,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1111,
+          "duration": 59.2,
+          "audio_mean_db": -15.6,
+          "silences": [],
+          "frames": {
+            "frames": 59,
+            "blank_frames": 0,
+            "frozen_ratio": 0.034,
+            "motion_mean": 8.734,
+            "caption_band_activity": 18.907,
+            "sharpness_median": 920.1,
+            "sharpness_hi_median": 329.1,
+            "sharpness_min": 229.6,
+            "hook_edge_touch": 48,
+            "phash": "18000000ffffff3e"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 35,
+          "hook_formula": "Unclassified"
+        },
+        "phash": "18000000ffffff3e",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
