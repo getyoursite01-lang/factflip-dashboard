@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:33:55.248060+00:00",
+  "updated": "2026-12-24T23:43:46.279118+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5138,7 +5138,7 @@
       "file": "videos/2026-12-24-movie-13-hours-the-secret-soldiers-of-benghazi-part-2-sc.mp4",
       "date": "2026-12-24",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene series part 2/3",
       "qc": {
         "pass": true,
@@ -5180,8 +5180,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/ZOlnnJd-l-U",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7723019804180778254"
     },
     {
       "id": "2026-12-24-ai-7-mind-bending-moments-in-tenet-that-will-blow-you",
