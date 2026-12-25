@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T18:39:25.411337+00:00",
+  "updated": "2026-12-25T18:43:48.861721+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5353,6 +5353,63 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/f3n5qhaD6m0",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7723295030781152526"
+    },
+    {
+      "id": "2026-12-25-movie-titanic-part-1-scene",
+      "title": "Titanic Part 1: Silent Deck, Deadly Secrets Unfold",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-25-movie-titanic-part-1-scene.mp4",
+      "date": "2026-12-25",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 1/3",
+      "qc": {
+        "pass": true,
+        "score": 70,
+        "issues": [
+          "video bitrate low: 1415 kbps",
+          "2 blank frames",
+          "caption sync drift 0.7s"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1416,
+          "duration": 48.0,
+          "audio_mean_db": -19.0,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 2,
+            "frozen_ratio": 0.0,
+            "motion_mean": 7.165,
+            "caption_band_activity": 9.437,
+            "sharpness_median": 627.4,
+            "sharpness_hi_median": 203.8,
+            "sharpness_min": 304.3,
+            "hook_edge_touch": 0,
+            "phash": "107ff9bf3f7f8000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.66,
+          "caption_coverage": 0.91
+        },
+        "phash": "107ff9bf3f7f8000",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Titanic",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
