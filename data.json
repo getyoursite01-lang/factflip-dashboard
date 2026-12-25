@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T23:29:44.687182+00:00",
+  "updated": "2026-12-25T23:34:53.693719+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5468,6 +5468,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/QlYuBIdj_IQ",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7723372167425035533"
+    },
+    {
+      "id": "2026-12-25-movie-titanic-part-2-scene",
+      "title": "Titanic Part 2: Commander's Threat to Women & Children",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-25-movie-titanic-part-2-scene.mp4",
+      "date": "2026-12-25",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 2/3",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "captions cover under 70% of spoken words"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 3064,
+          "duration": 48.0,
+          "audio_mean_db": -20.7,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 17.702,
+            "caption_band_activity": 18.884,
+            "sharpness_median": 1252.5,
+            "sharpness_hi_median": 588.7,
+            "sharpness_min": 545.5,
+            "hook_edge_touch": 10,
+            "phash": "00ffc47b38fe8200"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.02,
+          "caption_coverage": 0.62
+        },
+        "phash": "00ffc47b38fe8200",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Titanic",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
