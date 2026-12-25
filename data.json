@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:22:36.497240+00:00",
+  "updated": "2026-12-25T17:31:34.989316+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5304,7 +5304,7 @@
       "file": "videos/2026-12-25-ai-7-hidden-facts-about-the-1943-peenem-nde-launch-lo.mp4",
       "date": "2026-12-25",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -5351,8 +5351,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/f3n5qhaD6m0",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7723295030781152526"
     }
   ],
   "learnings": {
