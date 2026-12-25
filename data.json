@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:23:49.554903+00:00",
+  "updated": "2026-12-25T22:30:15.431209+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5419,7 +5419,7 @@
       "file": "videos/2026-12-25-ai-7-tense-moments-in-the-fire-balloon-mission.mp4",
       "date": "2026-12-25",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -5466,8 +5466,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/QlYuBIdj_IQ",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7723372167425035533"
     }
   ],
   "learnings": {
