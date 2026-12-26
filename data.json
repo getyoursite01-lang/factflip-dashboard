@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:06:05.296515+00:00",
+  "updated": "2026-12-26T17:20:25.793827+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5516,6 +5516,61 @@
       },
       "film": "Titanic",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-26-ai-5-shocking-truths-about-why-the-titanic-actually-s",
+      "title": "5 Shocking Truths About Why the Titanic Actually Sank",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-26-ai-5-shocking-truths-about-why-the-titanic-actually-s.mp4",
+      "date": "2026-12-26",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 44.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1501,
+          "duration": 44.0,
+          "audio_mean_db": -17.5,
+          "silences": [],
+          "frames": {
+            "frames": 44,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 12.558,
+            "caption_band_activity": 19.97,
+            "sharpness_median": 886.5,
+            "sharpness_hi_median": 343.7,
+            "sharpness_min": 359.5,
+            "hook_edge_touch": 0,
+            "phash": "ff1f207676000c08"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 58,
+          "hook_formula": "The Question"
+        },
+        "phash": "ff1f207676000c08",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
