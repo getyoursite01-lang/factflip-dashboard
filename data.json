@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:02:17.099522+00:00",
+  "updated": "2026-12-26T22:16:35.543788+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5624,6 +5624,61 @@
       },
       "film": "Titanic",
       "style": "emotional_hit",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-26-ai-5-shocking-reasons-you-ve-been-told-the-great-wall",
+      "title": "5 Shocking Reasons You’ve Been Told the Great Wall Is Visible From Space",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-26-ai-5-shocking-reasons-you-ve-been-told-the-great-wall.mp4",
+      "date": "2026-12-26",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 46.2,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1920,
+          "duration": 46.2,
+          "audio_mean_db": -17.5,
+          "silences": [],
+          "frames": {
+            "frames": 46,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 11.941,
+            "caption_band_activity": 22.428,
+            "sharpness_median": 779.4,
+            "sharpness_hi_median": 370.8,
+            "sharpness_min": 232.5,
+            "hook_edge_touch": 0,
+            "phash": "00007fc0c040e3fe"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 60,
+          "hook_formula": "The Impossible Claim"
+        },
+        "phash": "00007fc0c040e3fe",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
