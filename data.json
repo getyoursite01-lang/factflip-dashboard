@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:16:35.543788+00:00",
+  "updated": "2026-12-26T22:25:59.884937+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5640,7 +5640,7 @@
       "file": "videos/2026-12-26-ai-5-shocking-reasons-you-ve-been-told-the-great-wall.mp4",
       "date": "2026-12-26",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -5684,8 +5684,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/Ay9J8g1m-kE",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7723742063669431565"
     }
   ],
   "learnings": {
