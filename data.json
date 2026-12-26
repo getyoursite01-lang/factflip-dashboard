@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:38:50.944188+00:00",
+  "updated": "2026-12-26T18:43:01.061579+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5578,6 +5578,59 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/D90U_2BjeQ8",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7723665911374187789"
+    },
+    {
+      "id": "2026-12-26-movie-titanic-part-3-scene",
+      "title": "Titanic Part 3: Chaos on Deck – Will Jack Survive?",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-26-movie-titanic-part-3-scene.mp4",
+      "date": "2026-12-26",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 3/3",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 3397,
+          "duration": 48.0,
+          "audio_mean_db": -18.9,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 1,
+            "frozen_ratio": 0.0,
+            "motion_mean": 22.018,
+            "caption_band_activity": 23.31,
+            "sharpness_median": 989.4,
+            "sharpness_hi_median": 463.6,
+            "sharpness_min": 362.4,
+            "hook_edge_touch": 0,
+            "phash": "00ffcfff0b388c00"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.08,
+          "caption_coverage": 1.0
+        },
+        "phash": "00ffcfff0b388c00",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Titanic",
+      "style": "emotional_hit",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
