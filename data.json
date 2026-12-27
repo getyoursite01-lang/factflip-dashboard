@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:15:56.229972+00:00",
+  "updated": "2026-12-27T22:23:02.512532+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5862,7 +5862,7 @@
       "file": "videos/2026-12-27-ai-5-shocking-facts-about-the-boston-molasses-flood-y.mp4",
       "date": "2026-12-27",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -5906,8 +5906,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/3Bhy9oDns8o",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7724112122254249229"
     }
   ],
   "learnings": {
