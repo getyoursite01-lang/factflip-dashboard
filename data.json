@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:06:08.624987+00:00",
+  "updated": "2026-12-27T17:19:38.779257+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5734,6 +5734,63 @@
       },
       "film": "Dune",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-27-ai-7-surprising-reasons-cats-purr-that-you-ve-never-h",
+      "title": "7 Surprising Reasons Cats Purr That You’ve Never Heard",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-27-ai-7-surprising-reasons-cats-purr-that-you-ve-never-h.mp4",
+      "date": "2026-12-27",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "video bitrate low: 1276 kbps"
+        ],
+        "hard_fails": [],
+        "duration": 54.2,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1276,
+          "duration": 54.2,
+          "audio_mean_db": -17.7,
+          "silences": [],
+          "frames": {
+            "frames": 54,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 12.078,
+            "caption_band_activity": 20.106,
+            "sharpness_median": 1080.1,
+            "sharpness_hi_median": 483.1,
+            "sharpness_min": 239.3,
+            "hook_edge_touch": 8,
+            "phash": "c0800111b9bb01cb"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 56,
+          "hook_formula": "The Superlative"
+        },
+        "phash": "c0800111b9bb01cb",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
