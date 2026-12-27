@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:19:38.779257+00:00",
+  "updated": "2026-12-27T17:29:07.067308+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5750,7 +5750,7 @@
       "file": "videos/2026-12-27-ai-7-surprising-reasons-cats-purr-that-you-ve-never-h.mp4",
       "date": "2026-12-27",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -5796,8 +5796,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/k3wAZlUK9bU",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7724036695221472526"
     }
   ],
   "learnings": {
