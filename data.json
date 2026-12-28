@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:06:16.662741+00:00",
+  "updated": "2026-12-28T17:18:23.622272+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5963,21 +5963,78 @@
       "age_appeal_granted": false,
       "youtube_url": "",
       "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-28-ai-why-you-ve-never-seen-2-500-red-cross-photos-befor",
+      "title": "Why You’ve Never Seen 2,500 Red Cross Photos Before They Disappear",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-28-ai-why-you-ve-never-seen-2-500-red-cross-photos-befor.mp4",
+      "date": "2026-12-28",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "video bitrate low: 1394 kbps"
+        ],
+        "hard_fails": [],
+        "duration": 47.2,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1395,
+          "duration": 47.2,
+          "audio_mean_db": -17.3,
+          "silences": [],
+          "frames": {
+            "frames": 47,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 10.893,
+            "caption_band_activity": 16.685,
+            "sharpness_median": 1273.8,
+            "sharpness_hi_median": 325.3,
+            "sharpness_min": 97.8,
+            "hook_edge_touch": 0,
+            "phash": "ff1f838307170703"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 87,
+          "hook_formula": "The Question"
+        },
+        "phash": "ff1f838307170703",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
-    "updated": "2026-12-21",
+    "updated": "2026-12-28",
     "patterns": [
-      "Use a numbered list title with 5‑10 items and a high‑impact adjective (e.g., \"7 Shocking Facts…\", \"10 Crazy Secrets…\").",
-      "Lead with a \"What If\" or \"What Happens When\" scenario that flips a familiar concept (e.g., \"What If Earth Stopped Spinning…\").",
-      "Combine a popular movie/TV franchise with a tension keyword (\"Tense Moments\", \"Deadly Scene\") and a specific count (e.g., \"5 Tense Moments in Greyhound\").",
-      "Pair a hook formula \"The List\" with a curiosity‑driven promise (\"Facts That Will Make You Question Your Existence\").",
-      "Use a comparison or contrast structure (\"X vs Y\", \"Best vs Worst\") to create a quick mental duel for the viewer.",
-      "Add a time‑pressure phrase (\"Seconds\", \"Minutes\") to imply urgency and fast pacing (e.g., \"5 Seconds of Tension\").",
-      "Include a strong emotional trigger word (Shocking, Insane, Mind‑Blowing, Crazy) right after the number.",
-      "Mention a well‑known brand or title early in the title to capture algorithmic relevance (Avengers, Jumanji, The Big Short).",
-      "Structure the video as a fast‑cut countdown with a visual tally on screen for each point.",
-      "Start the script with a bold, unexpected statement that contradicts common knowledge, then promise to prove it."
+      "Use a numbered list title with a strong curiosity word (e.g., \"7 Shocking Facts\", \"5 Insane Moments\") followed by a specific hook phrase (e.g., \"That Will Make You Panic\").",
+      "Combine a popular movie/TV property with a high‑stakes scenario (e.g., \"Tense Seconds\", \"Deadly Countdown\") to attract fandom searches.",
+      "Lead with a \"what‑if\" or \"what‑happens when\" premise that promises a short, mind‑blowing answer (e.g., \"What If Earth Stopped Spinning for 5 Seconds?\").",
+      "Structure the video as a rapid‑fire countdown (10‑15 seconds per item) with on‑screen graphics and fast cuts to keep watch time high.",
+      "Add a \"hook formula\" tag in the title (e.g., \"The List\", \"The Stack\") to signal proven viral formula to the algorithm.",
+      "Include a bold numeric multiplier in the thumbnail (e.g., \"5×\", \"10×\") to emphasize the magnitude of the claim.",
+      "Feature a \"secret/hidden\" angle (e.g., \"Hidden Facts\", \"Unseen Secrets\") that suggests exclusive insider knowledge.",
+      "Use a short, punchy subtitle that creates a curiosity gap (e.g., \"You Won’t Believe #3\", \"Wait for the last one\").",
+      "Pair the main title with an emoji that matches the emotion (⚡️, 🔥, 🎬) to stand out in feed.",
+      "End the title with a direct call‑to‑action phrase that implies urgency (e.g., \"Watch Before It’s Deleted\", \"Don’t Miss This\")."
     ]
   },
   "memes_parked": true
