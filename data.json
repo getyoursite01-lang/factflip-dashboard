@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:39:05.976768+00:00",
+  "updated": "2026-12-28T18:44:49.911293+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6013,6 +6013,59 @@
       },
       "film": "",
       "style": "",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-28-movie-cast-away-part-1-scene",
+      "title": "Cast Away Part 1: The Cut That Triggers Madness",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-28-movie-cast-away-part-1-scene.mp4",
+      "date": "2026-12-28",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 1/3",
+      "qc": {
+        "pass": true,
+        "score": 95,
+        "issues": [
+          "caption sync unverified (no word timings)"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1885,
+          "duration": 48.0,
+          "audio_mean_db": -21.4,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.064,
+            "motion_mean": 7.197,
+            "caption_band_activity": 8.74,
+            "sharpness_median": 643.2,
+            "sharpness_hi_median": 305.9,
+            "sharpness_min": 571.7,
+            "hook_edge_touch": 0,
+            "phash": "c00000c3ef9fffff"
+          },
+          "profanity_count": 0
+        },
+        "phash": "c00000c3ef9fffff",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Cast Away",
+      "style": "tense_dialogue",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
