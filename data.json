@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:34:13.716402+00:00",
+  "updated": "2026-12-28T23:40:53.171043+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6029,7 +6029,7 @@
       "file": "videos/2026-12-28-movie-cast-away-part-1-scene.mp4",
       "date": "2026-12-28",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene series part 1/3",
       "qc": {
         "pass": true,
@@ -6071,8 +6071,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/fLlVwjkG7ws",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7724503417430756622"
     },
     {
       "id": "2026-12-28-ai-5-shocking-facts-about-the-ten-kilometer-kola-bore",
