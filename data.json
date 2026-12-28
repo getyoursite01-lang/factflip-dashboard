@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T23:29:03.901310+00:00",
+  "updated": "2026-12-28T23:34:13.716402+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6132,6 +6132,60 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/IVcTYaWkIYg",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7724482884207201550"
+    },
+    {
+      "id": "2026-12-28-movie-cast-away-part-2-scene",
+      "title": "Cast Away Part 2: Tension Rises as Chuck Confronts the Unknown",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-28-movie-cast-away-part-2-scene.mp4",
+      "date": "2026-12-28",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 2/3",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "frame similar to earlier video (phash dist 6): 7 Shocking Secrets Behind Sing 2’s Tense",
+          "caption sync unverified (no word timings)"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2547,
+          "duration": 48.0,
+          "audio_mean_db": -21.3,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 18.656,
+            "caption_band_activity": 22.071,
+            "sharpness_median": 830.3,
+            "sharpness_hi_median": 528.4,
+            "sharpness_min": 673.0,
+            "hook_edge_touch": 0,
+            "phash": "00000002fbfeffff"
+          },
+          "profanity_count": 0
+        },
+        "phash": "00000002fbfeffff",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Cast Away",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
