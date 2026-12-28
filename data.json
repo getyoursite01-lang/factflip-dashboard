@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T18:44:49.911293+00:00",
+  "updated": "2026-12-28T18:51:45.955223+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -5917,7 +5917,7 @@
       "file": "videos/2026-12-27-movie-dune-part-3-scene.mp4",
       "date": "2026-12-27",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene series part 3/3",
       "qc": {
         "pass": true,
@@ -5961,8 +5961,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/49-aBFOvzII",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7724429045550583054"
     },
     {
       "id": "2026-12-28-ai-why-you-ve-never-seen-2-500-red-cross-photos-befor",
