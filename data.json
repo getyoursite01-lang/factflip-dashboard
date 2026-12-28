@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T22:02:26.987245+00:00",
+  "updated": "2026-12-28T22:14:53.541028+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6066,6 +6066,65 @@
       },
       "film": "Cast Away",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-28-ai-5-shocking-facts-about-the-ten-kilometer-kola-bore",
+      "title": "5 Shocking Facts About the Ten‑Kilometer Kola Borehole That Will Change Your View of Earth",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-28-ai-5-shocking-facts-about-the-ten-kilometer-kola-bore.mp4",
+      "date": "2026-12-28",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 80,
+        "issues": [
+          "video bitrate low: 1438 kbps",
+          "duration outside sweet spot: 68s",
+          "hook too long: 13 words"
+        ],
+        "hard_fails": [],
+        "duration": 68.1,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1438,
+          "duration": 68.1,
+          "audio_mean_db": -17.2,
+          "silences": [],
+          "frames": {
+            "frames": 68,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 11.409,
+            "caption_band_activity": 17.756,
+            "sharpness_median": 1022.1,
+            "sharpness_hi_median": 511.0,
+            "sharpness_min": 56.0,
+            "hook_edge_touch": 56,
+            "phash": "ff1de1010eef0f1b"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 78,
+          "hook_formula": "The Question"
+        },
+        "phash": "ff1de1010eef0f1b",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
