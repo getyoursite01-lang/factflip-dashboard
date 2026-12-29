@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:07:17.003132+00:00",
+  "updated": "2026-12-29T17:24:04.011582+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6179,6 +6179,65 @@
       },
       "film": "Cast Away",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-29-ai-7-shocking-secrets-about-the-2-million-hidden-war-",
+      "title": "7 Shocking Secrets About the 2 Million Hidden War Letters That Will Change History",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-29-ai-7-shocking-secrets-about-the-2-million-hidden-war-.mp4",
+      "date": "2026-12-29",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 75,
+        "issues": [
+          "video bitrate low: 934 kbps",
+          "duration outside sweet spot: 61s",
+          "only 4 scenes"
+        ],
+        "hard_fails": [],
+        "duration": 61.3,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 935,
+          "duration": 61.3,
+          "audio_mean_db": -17.2,
+          "silences": [],
+          "frames": {
+            "frames": 61,
+            "blank_frames": 0,
+            "frozen_ratio": 0.25,
+            "motion_mean": 6.547,
+            "caption_band_activity": 14.853,
+            "sharpness_median": 1051.9,
+            "sharpness_hi_median": 405.8,
+            "sharpness_min": 281.1,
+            "hook_edge_touch": 0,
+            "phash": "0643e3e0f0f0f0e0"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.02,
+          "caption_coverage": 0.95,
+          "hook_verdict": 96,
+          "hook_formula": "The Question"
+        },
+        "phash": "0643e3e0f0f0f0e0",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
