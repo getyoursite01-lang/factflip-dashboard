@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:30:09.068525+00:00",
+  "updated": "2026-12-29T23:34:05.800458+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6357,6 +6357,62 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/uGwy771EBXw",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7724854994209361165"
+    },
+    {
+      "id": "2026-12-29-movie-yesterday-part-1-scene",
+      "title": "Yesterday Part 1: New Guitar, Broken Dream?",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-29-movie-yesterday-part-1-scene.mp4",
+      "date": "2026-12-29",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 1/3",
+      "qc": {
+        "pass": true,
+        "score": 80,
+        "issues": [
+          "video bitrate low: 1000 kbps",
+          "captions cover under 70% of spoken words"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1000,
+          "duration": 48.0,
+          "audio_mean_db": -19.4,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.085,
+            "motion_mean": 14.503,
+            "caption_band_activity": 15.593,
+            "sharpness_median": 1407.1,
+            "sharpness_hi_median": 599.7,
+            "sharpness_min": 624.4,
+            "hook_edge_touch": 0,
+            "phash": "007f71bf83828200"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 0.4
+        },
+        "phash": "007f71bf83828200",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Yesterday",
+      "style": "emotional_hit",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
