@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:15:45.261896+00:00",
+  "updated": "2026-12-30T22:21:25.682745+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6535,7 +6535,7 @@
       "file": "videos/2026-12-30-ai-3-hidden-facts-about-the-1952-great-smog-that-will.mp4",
       "date": "2026-12-30",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -6581,8 +6581,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/8vlhLmLw7Uk",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7725225333254835469"
     }
   ],
   "learnings": {
