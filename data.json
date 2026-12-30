@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:02:26.675596+00:00",
+  "updated": "2026-12-30T22:15:45.261896+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6519,6 +6519,63 @@
       },
       "film": "Yesterday",
       "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-30-ai-3-hidden-facts-about-the-1952-great-smog-that-will",
+      "title": "3 Hidden Facts About the 1952 Great Smog That Will Shock You",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-30-ai-3-hidden-facts-about-the-1952-great-smog-that-will.mp4",
+      "date": "2026-12-30",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "video bitrate low: 1264 kbps"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1265,
+          "duration": 48.0,
+          "audio_mean_db": -17.2,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.021,
+            "motion_mean": 9.313,
+            "caption_band_activity": 17.479,
+            "sharpness_median": 851.4,
+            "sharpness_hi_median": 316.2,
+            "sharpness_min": 70.8,
+            "hook_edge_touch": 349,
+            "phash": "f0fcfcfc7e000000"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 72,
+          "hook_formula": "The Question"
+        },
+        "phash": "f0fcfcfc7e000000",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
