@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:06:19.656548+00:00",
+  "updated": "2026-12-30T17:23:52.601292+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6406,6 +6406,64 @@
       },
       "film": "Yesterday",
       "style": "emotional_hit",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-30-ai-5-forgotten-maps-that-showed-the-north-pole-before",
+      "title": "5 Forgotten Maps That Showed the North Pole Before It Was Realized",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-30-ai-5-forgotten-maps-that-showed-the-north-pole-before.mp4",
+      "date": "2026-12-30",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "hook too long: 9 words",
+          "weak spoken hook score 45/100"
+        ],
+        "hard_fails": [],
+        "duration": 55.3,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2482,
+          "duration": 55.3,
+          "audio_mean_db": -17.3,
+          "silences": [],
+          "frames": {
+            "frames": 55,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 11.165,
+            "caption_band_activity": 19.594,
+            "sharpness_median": 1802.0,
+            "sharpness_hi_median": 595.8,
+            "sharpness_min": 559.6,
+            "hook_edge_touch": 172,
+            "phash": "003b7f7e7e7e7c10"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.08,
+          "caption_coverage": 0.99,
+          "hook_verdict": 45,
+          "hook_formula": "The Direct Address"
+        },
+        "phash": "003b7f7e7e7e7c10",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
