@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:38:58.721199+00:00",
+  "updated": "2026-12-31T18:43:22.351773+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6696,6 +6696,59 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/szr9_y8rkJc",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7725521548471192845"
+    },
+    {
+      "id": "2026-12-31-movie-monsters-university-part-1-scene",
+      "title": "Monsters University Part 1: Missing Monster Sparks Deadly Countdown",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-31-movie-monsters-university-part-1-scene.mp4",
+      "date": "2026-12-31",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 1/3",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2888,
+          "duration": 48.0,
+          "audio_mean_db": -19.9,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 28.494,
+            "caption_band_activity": 28.664,
+            "sharpness_median": 1558.4,
+            "sharpness_hi_median": 499.6,
+            "sharpness_min": 817.3,
+            "hook_edge_touch": 258,
+            "phash": "6e00fffa8b06fc70"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 0.98
+        },
+        "phash": "6e00fffa8b06fc70",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Monsters University",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
