@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T22:19:28.362578+00:00",
+  "updated": "2026-12-31T22:25:59.543243+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6758,7 +6758,7 @@
       "file": "videos/2026-12-31-ai-7-shocking-facts-about-the-berlin-airlift-that-wil.mp4",
       "date": "2026-12-31",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -6806,8 +6806,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/upZM9wsdazY",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7725597380975856909"
     }
   ],
   "learnings": {
