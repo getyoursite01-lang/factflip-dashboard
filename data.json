@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:29:06.037731+00:00",
+  "updated": "2026-12-31T23:33:02.048542+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6808,6 +6808,59 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/upZM9wsdazY",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7725597380975856909"
+    },
+    {
+      "id": "2026-12-31-movie-monsters-university-part-2-scene",
+      "title": "Monsters University Part 2: Dark Secrets Behind Scare Energy",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2026-12-31-movie-monsters-university-part-2-scene.mp4",
+      "date": "2026-12-31",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 2/3",
+      "qc": {
+        "pass": true,
+        "score": 100,
+        "issues": [],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2268,
+          "duration": 48.0,
+          "audio_mean_db": -18.6,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 24.39,
+            "caption_band_activity": 28.239,
+            "sharpness_median": 1162.9,
+            "sharpness_hi_median": 405.5,
+            "sharpness_min": 687.1,
+            "hook_edge_touch": 840,
+            "phash": "000000041effff1f"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 0.99
+        },
+        "phash": "000000041effff1f",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Monsters University",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
