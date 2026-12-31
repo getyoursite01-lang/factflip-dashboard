@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:06:17.646648+00:00",
+  "updated": "2026-12-31T17:24:57.166307+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6631,6 +6631,64 @@
       },
       "film": "Yesterday",
       "style": "emotional_hit",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
+    },
+    {
+      "id": "2026-12-31-ai-7-deadly-traps-that-keep-you-trapped-inside-the-la",
+      "title": "7 Deadly Traps That Keep You Trapped Inside The Labyrinth",
+      "channel": "ai_videos",
+      "channel_label": "FactFlip",
+      "file": "videos/2026-12-31-ai-7-deadly-traps-that-keep-you-trapped-inside-the-la.mp4",
+      "date": "2026-12-31",
+      "duration": null,
+      "status": "ready",
+      "format": "",
+      "qc": {
+        "pass": true,
+        "score": 85,
+        "issues": [
+          "video bitrate low: 1155 kbps",
+          "duration outside sweet spot: 73s"
+        ],
+        "hard_fails": [],
+        "duration": 73.2,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 1155,
+          "duration": 73.2,
+          "audio_mean_db": -15.8,
+          "silences": [],
+          "frames": {
+            "frames": 73,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 8.383,
+            "caption_band_activity": 17.396,
+            "sharpness_median": 940.8,
+            "sharpness_hi_median": 313.3,
+            "sharpness_min": 478.4,
+            "hook_edge_touch": 0,
+            "phash": "08668fc3dbc7c783"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.0,
+          "caption_coverage": 1.0,
+          "hook_verdict": 70,
+          "hook_formula": "The Question"
+        },
+        "phash": "08668fc3dbc7c783",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "",
+      "style": "",
       "age_risk": false,
       "tiktok_under_review": false,
       "youtube_age_restricted": false,
