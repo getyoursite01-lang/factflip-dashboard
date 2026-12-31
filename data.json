@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:24:57.166307+00:00",
+  "updated": "2026-12-31T17:32:24.625856+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6647,7 +6647,7 @@
       "file": "videos/2026-12-31-ai-7-deadly-traps-that-keep-you-trapped-inside-the-la.mp4",
       "date": "2026-12-31",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "",
       "qc": {
         "pass": true,
@@ -6694,8 +6694,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/szr9_y8rkJc",
+      "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7725521548471192845"
     }
   ],
   "learnings": {
