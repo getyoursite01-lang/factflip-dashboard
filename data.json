@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:41:11.518818+00:00",
+  "updated": "2027-01-01T23:48:16.012475+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6929,7 +6929,7 @@
       "file": "videos/2027-01-01-movie-monsters-university-part-3-scene.mp4",
       "date": "2027-01-01",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene series part 3/3",
       "qc": {
         "pass": true,
@@ -6971,8 +6971,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/ikoNZvSc94w",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7725989630578920718"
     },
     {
       "id": "2027-01-01-ai-7-shocking-facts-about-the-eiffel-tower-that-will-",
