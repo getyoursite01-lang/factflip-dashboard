@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:42:52.222540+00:00",
+  "updated": "2027-01-01T18:49:55.768311+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -6817,7 +6817,7 @@
       "file": "videos/2026-12-31-movie-monsters-university-part-2-scene.mp4",
       "date": "2026-12-31",
       "duration": null,
-      "status": "ready",
+      "status": "published",
       "format": "real movie scene series part 2/3",
       "qc": {
         "pass": true,
@@ -6859,8 +6859,8 @@
       "youtube_age_restricted": false,
       "youtube_claimed_content": false,
       "age_appeal_granted": false,
-      "youtube_url": "",
-      "tiktok_url": ""
+      "youtube_url": "https://youtube.com/shorts/MSrlXjlY8P0",
+      "tiktok_url": "https://www.tiktok.com/@scenflip/video/7581226779232054535"
     },
     {
       "id": "2027-01-01-ai-3-shocking-facts-about-the-1908-tunguska-explosion",
