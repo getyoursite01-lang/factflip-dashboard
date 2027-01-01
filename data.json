@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:30:10.569806+00:00",
+  "updated": "2027-01-01T23:41:11.518818+00:00",
   "channels": {
     "ai_videos": {
       "accounts": {
@@ -7030,6 +7030,61 @@
       "age_appeal_granted": false,
       "youtube_url": "https://youtube.com/shorts/bEvR7DfguOw",
       "tiktok_url": "https://www.tiktok.com/@dadgolubev/video/7725967590350212365"
+    },
+    {
+      "id": "2027-01-01-movie-soft-rain-part-1-scene",
+      "title": "Soft Rain Part 1: 5 Tense Seconds That Threaten Everything",
+      "channel": "movie",
+      "channel_label": "SceneFlip",
+      "file": "videos/2027-01-01-movie-soft-rain-part-1-scene.mp4",
+      "date": "2027-01-01",
+      "duration": null,
+      "status": "ready",
+      "format": "real movie scene series part 1/3",
+      "qc": {
+        "pass": true,
+        "score": 90,
+        "issues": [
+          "caption sync drift 0.8s"
+        ],
+        "hard_fails": [],
+        "duration": 48.0,
+        "checks": {
+          "fps": 30.0,
+          "video_bitrate_kbps": 2943,
+          "duration": 48.0,
+          "audio_mean_db": -21.2,
+          "silences": [],
+          "frames": {
+            "frames": 48,
+            "blank_frames": 0,
+            "frozen_ratio": 0.0,
+            "motion_mean": 19.71,
+            "caption_band_activity": 21.28,
+            "sharpness_median": 728.8,
+            "sharpness_hi_median": 377.1,
+            "sharpness_min": 473.0,
+            "hook_edge_touch": 0,
+            "phash": "97397b670000cde2"
+          },
+          "profanity_count": 0,
+          "sync_drift_s": 0.78,
+          "caption_coverage": 0.76
+        },
+        "phash": "97397b670000cde2",
+        "profanity_count": 0,
+        "age_risk": false,
+        "qc_version": 5
+      },
+      "film": "Soft Rain",
+      "style": "tense_dialogue",
+      "age_risk": false,
+      "tiktok_under_review": false,
+      "youtube_age_restricted": false,
+      "youtube_claimed_content": false,
+      "age_appeal_granted": false,
+      "youtube_url": "",
+      "tiktok_url": ""
     }
   ],
   "learnings": {
